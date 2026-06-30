@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARIA Radar | 2026-06-30</title>
+    <style>
+        :root {
+            --bg-main: #0d1117;
+            --bg-card: #161b22;
+            --border: #30363d;
+            --text-primary: #e6edf3;
+            --text-secondary: #8b949e;
+            --accent: #58a6ff;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        header {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+        h1 { font-size: 28px; font-weight: 600; margin-bottom: 8px; display: flex; align-items: center; gap: 10px; }
+        .meta-stats { color: var(--text-secondary); font-size: 14px; }
+        
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 24px;
+            margin-bottom: 24px;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .card:hover {
+            border-color: #8b949e;
+            transform: translateY(-2px);
+        }
+        
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 16px;
+            gap: 16px;
+        }
+        
+        .card-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--accent);
+            text-decoration: none;
+            line-height: 1.3;
+        }
+        .card-title:hover { text-decoration: underline; }
+        
+        .badges {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 12px;
+        }
+        
+        .badge {
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .tag-badge {
+            background: rgba(139, 148, 158, 0.1);
+            border: 1px solid rgba(139, 148, 158, 0.2);
+            color: var(--text-secondary);
+        }
+        
+        .analysis-content {
+            font-size: 14px;
+            color: #c9d1d9;
+        }
+        
+        .analysis-content h3 {
+            color: var(--text-primary);
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin: 16px 0 6px 0;
+            color: var(--text-secondary);
+        }
+        
+        .analysis-content p, .analysis-content ul {
+            margin-bottom: 12px;
+        }
+        
+        .analysis-content ul {
+            padding-left: 20px;
+        }
+        
+        .source-meta {
+            margin-top: 20px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            font-size: 12px;
+            color: var(--text-secondary);
+            display: flex;
+            gap: 16px;
+        }
+        
+        .footer {
+            margin-top: 60px;
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-secondary);
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛰️ ARIA Intelligence Radar</h1>
+            <div class="meta-stats">
+                2026-06-30 &nbsp;•&nbsp; 20 Items Analyzed &nbsp;•&nbsp; 20 High-Impact Signals
+            </div>
+        </header>
+
+        <main>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://github.com/usestrix/strix" target="_blank" class="card-title">usestrix/strix</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(123, 47, 190, 0.2); color: #c47cff; border: 1px solid rgba(123, 47, 190, 0.5);">
+                                ⚡ game changer
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span><span class="badge tag-badge">OPEN_SOURCE</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Strix is an open-source AI penetration testing tool designed to identify and fix vulnerabilities in applications. It is built using Python and has gained significant attention on GitHub. This tool leverages AI model capabilities to enhance the penetration testing process.
+
+</p><h3>The Delta</h3><p>
+**First appearance in ARIA's radar — no predecessor on record.**
+
+</p><h3>Why It Matters</h3><p>
+Strix's significance lies in its ability to utilize AI for penetration testing, which can potentially automate and improve the vulnerability detection process, making it a valuable asset for developers and security teams. This can lead to more efficient and effective application security testing.
+
+</p><h3>Where To Use It</h3><p><br>1. Web application security testing to identify potential vulnerabilities.<br>2. Automated penetration testing for mobile applications.<br>3. Integration into CI/CD pipelines for continuous security assessment.
+
+</p><h3>Impact Score</h3><p>
+Game-Changer, because it introduces AI-driven automation to the traditionally manual and time-consuming process of penetration testing, potentially revolutionizing application security.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: GITHUB</span>
+                    <span>🔗 <a href="https://github.com/usestrix/strix" target="_blank" style="color: var(--text-secondary);">github.com</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://semgrep.dev/blog/2026/we-have-mythos-at-home-glm-52-beats-claude-in-our-cyber-benchmarks/" target="_blank" class="card-title">GLM 5.2 beats Claude in our benchmarks</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+GLM 5.2 is an AI model that has been compared to Claude in benchmarks, with GLM 5.2 emerging as the superior model. This comparison is significant as it provides insight into the performance of different AI models. The benchmarks highlight the capabilities and limitations of each model.
+
+</p><h3>The Delta</h3><p>
+**First appearance in ARIA's radar — no predecessor on record.**
+
+</p><h3>Why It Matters</h3><p>
+The comparison between GLM 5.2 and Claude matters because it provides developers and researchers with valuable information about the performance of different AI models. This information can inform decisions about which models to use for specific applications, and can help drive the development of more advanced and capable AI models.
+
+</p><h3>Where To Use It</h3><p><br>1. Natural Language Processing (NLP) tasks, where the superior performance of GLM 5.2 can be leveraged to improve accuracy and efficiency.<br>2. Machine learning model selection, where the benchmarks can inform decisions about which model to use for a particular application.<br>3. AI research and development, where the comparison between GLM 5.2 and Claude can provide insights and guidance for the development of more advanced AI models.
+
+</p><h3>Impact Score</h3><p>
+High, because the comparison between GLM 5.2 and Claude provides significant insights into the performance of different AI models, which can inform decisions and drive the development of more advanced and capable AI models.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: HACKERNEWS</span>
+                    <span>🔗 <a href="https://semgrep.dev/blog/2026/we-have-mythos-at-home-glm-52-beats-claude-in-our-cyber-benchmarks/" target="_blank" style="color: var(--text-secondary);">semgrep.dev</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://github.com/deepreinforce-ai/Ornith-1" target="_blank" class="card-title">Ornith-1.0: self-improving open-source models for agentic coding</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span><span class="badge tag-badge">OPEN_SOURCE</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Ornith-1.0 is an open-source model for agentic coding that has self-improving capabilities, allowing it to autonomously enhance its performance over time. This model is a significant development in the field of AI, particularly in the area of coding and software development. By being open-source, Ornith-1.0 enables community-driven improvements and contributions.
+
+</p><h3>The Delta</h3><p>
+Compared to GPT-5.3 Codex, Ornith-1.0 appears to be a more advanced version with a greater emphasis on self-improvement, as indicated by its open-source nature and agentic coding capabilities. While GPT-5.3 Codex was instrumental in creating itself through staff evaluation, Ornith-1.0's self-improvement capabilities are likely more autonomous and community-driven, given its open-source status. Additionally, Ornith-1.0's focus on agentic coding suggests a broader range of applications and a more extensive set of features compared to GPT-5.3 Codex, which was primarily marketed to software developers.
+
+</p><h3>Why It Matters</h3><p>
+The practical significance of Ornith-1.0 lies in its potential to revolutionize the way software development is approached, by providing a self-improving model that can learn from its interactions and adapt to new tasks and environments. This can lead to increased efficiency, productivity, and innovation in the field of software development, as well as potentially opening up new avenues for automation and AI-driven coding.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for Ornith-1.0:<br>1. **Automated coding**: Ornith-1.0 can be used to automate repetitive coding tasks, such as data processing and formatting, freeing up human developers to focus on more complex and creative tasks.<br>2. **Software development assistance**: Ornith-1.0 can assist human developers by providing suggestions, completing code snippets, and even debugging code, making the development process faster and more efficient.<br>3. **AI-driven coding research**: Ornith-1.0 can be used as a research tool to explore new areas of AI-driven coding, such as autonomous coding, code generation, and code optimization.
+
+</p><h3>Impact Score</h3><p>
+High, because Ornith-1.0's self-improving capabilities and open-source nature have the potential to significantly impact the field of software development, leading to increased efficiency, productivity, and innovation.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: HACKERNEWS</span>
+                    <span>🔗 <a href="https://github.com/deepreinforce-ai/Ornith-1" target="_blank" style="color: var(--text-secondary);">github.com</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://deep-reinforce.com/ornith_1_0.html" target="_blank" class="card-title">Ornith-1.0: Self-scaffolding LLMs for agentic coding</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span><span class="badge tag-badge">OPEN_SOURCE</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Ornith-1.0 is a self-scaffolding Large Language Model (LLM) designed for agentic coding, which enables it to improve and adapt through interactions. This technology has the potential to revolutionize coding assistance by making it more efficient and effective. Ornith-1.0 is an open-source model, allowing for community contributions and advancements.
+
+</p><h3>The Delta</h3><p>
+Compared to Claude Code, Ornith-1.0 appears to be a more advanced agentic coding tool, with the addition of self-scaffolding capabilities. While Claude Code focuses on automating routine tasks, explaining complex code, and handling git workflows through natural language commands, Ornith-1.0 takes this a step further by incorporating self-improving open-source models that enable it to adapt and learn from its interactions, potentially leading to more efficient and effective coding assistance.
+
+</p><h3>Why It Matters</h3><p>
+The development of Ornith-1.0 matters because it represents a significant advancement in AI-powered coding tools, offering the potential to greatly improve coding efficiency and effectiveness. By incorporating self-scaffolding capabilities, Ornith-1.0 can learn and adapt to the needs of developers, making it a valuable asset for software development teams.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for Ornith-1.0:<br>1. **Automating routine coding tasks**: Ornith-1.0 can be used to automate tasks such as code completion, bug fixing, and testing, freeing up developers to focus on more complex and creative tasks.<br>2. **Improving code quality**: Ornith-1.0's self-scaffolding capabilities can help improve code quality by suggesting better coding practices, detecting potential errors, and providing explanations for complex code.<br>3. **Enhancing developer productivity**: By providing efficient and effective coding assistance, Ornith-1.0 can help developers complete tasks faster and with greater accuracy, leading to increased productivity and job satisfaction.
+
+</p><h3>Impact Score</h3><p>
+High, because Ornith-1.0's self-scaffolding capabilities and open-source model have the potential to significantly improve coding efficiency and effectiveness, making it a valuable tool for software development teams.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: HACKERNEWS</span>
+                    <span>🔗 <a href="https://deep-reinforce.com/ornith_1_0.html" target="_blank" style="color: var(--text-secondary);">deep-reinforce.com</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://vllm.ai/blog/2026-06-29-micro-agent-frontier-models" target="_blank" class="card-title">Micro-Agent: Beat Frontier Models with Collaboration Inside Model API</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Micro-Agent is a new approach to AI models that utilizes collaboration inside a model API to beat frontier models. This method focuses on working with multiple models in tandem to improve performance and efficiency. By doing so, Micro-Agent differentiates itself from other models like Codex.
+
+</p><h3>The Delta</h3><p>
+Compared to Codex, OpenAI's agentic coding model, Micro-Agent appears to be a more specialized and collaborative tool. While Codex can perform a wide range of tasks, including creating complex games and apps, Micro-Agent focuses on beating frontier models through collaboration inside a model API. Micro-Agent's primary advantage lies in its ability to work with multiple models in tandem, potentially leading to improved performance and efficiency. In contrast, Codex is a standalone model that can perform tasks independently.
+
+</p><h3>Why It Matters</h3><p>
+The practical significance of Micro-Agent lies in its potential to improve the performance and efficiency of AI models by facilitating collaboration between multiple models. This approach could lead to breakthroughs in various applications, such as complex problem-solving, data analysis, and decision-making. By leveraging the strengths of multiple models, Micro-Agent could help overcome the limitations of individual models and achieve better outcomes.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for Micro-Agent:<br>1. **Complex problem-solving**: Micro-Agent can be used to tackle complex problems that require the collaboration of multiple models, such as optimizing supply chains or predicting stock market trends.<br>2. **Data analysis**: Micro-Agent can be applied to data analysis tasks, such as identifying patterns or making predictions, by combining the strengths of multiple models.<br>3. **Decision-making**: Micro-Agent can be used to support decision-making processes by providing more accurate and comprehensive insights, derived from the collaboration of multiple models.
+
+</p><h3>Impact Score</h3><p>
+High, because Micro-Agent's collaborative approach has the potential to significantly improve the performance and efficiency of AI models, leading to breakthroughs in various applications.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: HACKERNEWS</span>
+                    <span>🔗 <a href="https://vllm.ai/blog/2026-06-29-micro-agent-frontier-models" target="_blank" style="color: var(--text-secondary);">vllm.ai</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30645v1" target="_blank" class="card-title">VLK: Learning Humanoid Loco-Manipulation from Synthetic Interactions in Reconstructed Scenes</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+VLK is a novel approach to learning humanoid loco-manipulation by generating synthetic interactions in reconstructed scenes, enabling the creation of vision-language-kinematics (VLK) supervision. This method allows for the prediction of short-horizon whole-body kinematic trajectories, which can be converted into actions on a physical humanoid. The approach leverages 3D Gaussian Splatting to reconstruct indoor environments and synthesizes navigation and object-interaction trajectories.
+
+</p><h3>The Delta</h3><p>
+Compared to Robometer, VLK: Learning Humanoid Loco-Manipulation from Synthetic Interactions in Reconstructed Scenes offers a distinct approach to robotic reward modeling by generating vision-language-kinematics (VLK) supervision synthetically in reconstructed scenes, rather than relying on expert demonstrations or large-scale datasets. VLK's pipeline leverages 3D Gaussian Splatting to reconstruct metric-scale indoor environments, synthesizes navigation and object-interaction trajectories, and renders paired egocentric observations, resulting in 48,000 paired trajectories with no human intervention. In contrast, Robometer is trained with a dual objective of frame-level progress loss and trajectory-comparison preference loss, using a curated dataset of over one million trajectories. While both methods aim to improve robotic reward modeling, VLK's focus on synthetic data generation and whole-body kinematic trajectories sets it apart from Robometer's emphasis on large-scale dataset curation and trajectory comparison.
+
+</p><h3>Why It Matters</h3><p>
+The VLK approach has significant practical implications for the development of humanoid robots, as it enables the creation of effective supervision for perception-based loco-manipulation tasks without requiring large-scale datasets or expert demonstrations. This can accelerate the development of humanoid robots that can perform complex tasks in real-world environments, such as navigation and object manipulation.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for the VLK approach:<br>1. **Humanoid robot development**: The VLK approach can be used to develop humanoid robots that can perform complex tasks in real-world environments, such as navigation and object manipulation.<br>2. **Robotics research**: The VLK approach can be used to study the development of perception-based loco-manipulation skills in humanoid robots and to explore new applications for these skills.<br>3. **Industrial automation**: The VLK approach can be used to develop humanoid robots that can perform tasks in industrial environments, such as assembly and manufacturing.
+
+</p><h3>Impact Score</h3><p>
+High, because the VLK approach has the potential to significantly accelerate the development of humanoid robots that can perform complex tasks in real-world environments, and can be applied to a wide range of applications, from robotics research to industrial automation.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30645v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30642v1" target="_blank" class="card-title">LeVo 2: Stable and Melodious Song Generation via Hierarchical Representation Modeling and Progressive Post-Training</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+LeVo 2 is a hybrid AI model framework for generating full-length songs that preserves coherence, musicality, and detailed acoustics. It uses a hierarchical representation modeling approach, combining language model-based prediction with diffusion-based waveform reconstruction. This allows for controllable song generation that balances semantic planning with track-specific refinement.
+
+</p><h3>The Delta</h3><p>
+Compared to RhythmBERT, LeVo 2 presents a more complex and nuanced approach to hierarchical modeling, addressing the structural trade-off between mixed-token modeling and dual-track prediction in full-length song generation. While RhythmBERT focuses on encoding ECG waveforms into symbolic tokens, LeVo 2 employs a hybrid LLM-Diffusion framework to predict mixed tokens for semantic planning, followed by parallel prediction of vocal and accompaniment tokens for track-specific refinement. Additionally, LeVo 2 incorporates a diffusion-based Music Codec to reconstruct full-length waveforms, whereas RhythmBERT relies on autoencoder-based latent representations.
+
+</p><h3>Why It Matters</h3><p>
+The development of LeVo 2 has significant practical implications for the field of music generation, as it offers a more sophisticated and controllable approach to creating full-length songs. By addressing the trade-offs between mixed-token modeling and dual-track prediction, LeVo 2 can generate songs that are both coherent and musically appealing, with detailed vocal and accompaniment acoustics. This can be particularly useful for applications such as music production, advertising, and entertainment.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for LeVo 2:<br>1. Music production: LeVo 2 can be used to generate high-quality, full-length songs for albums, soundtracks, or live performances.<br>2. Advertising: The model can be used to create customized music for advertisements, jingles, or branding campaigns.<br>3. Video game development: LeVo 2 can be used to generate dynamic, adaptive soundtracks for video games, enhancing the gaming experience.<br>4. Virtual reality experiences: The model can be used to create immersive, interactive music experiences for virtual reality applications.<br>5. Music education: LeVo 2 can be used to generate educational music content, such as interactive lessons or exercises.
+
+</p><h3>Impact Score</h3><p>
+High, as LeVo 2's ability to generate coherent, musically appealing, and controllable full-length songs has the potential to revolutionize the music industry and beyond.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30642v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30639v1" target="_blank" class="card-title">Self-Evolving World Models for LLM Agent Planning</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+The Self-Evolving World Models for LLM Agent Planning is a framework that enables long-horizon LLM agents to predict action consequences before execution. This framework, called WorldEvolver, revises its deployment-time context while keeping the downstream agent and model parameters frozen. It integrates three modules: Episodic Memory, Semantic Memory, and Selective Foresight, to enhance world model prediction accuracy and downstream agent success rate.
+
+</p><h3>The Delta</h3><p>
+Compared to Foundation World Models for Agents that Learn, Verify, and Adapt Reliably Beyond Static Environments, WorldEvolver introduces a self-evolving world model framework that revises its deployment-time context while keeping the downstream agent and all model parameters frozen. While Foundation World Models focuses on persistent, compositional representations that unify reinforcement learning, reactive/program synthesis, and abstraction mechanisms, WorldEvolver integrates three modules: Episodic Memory, Semantic Memory, and Selective Foresight, to enhance world model prediction accuracy and downstream agent success rate. WorldEvolver's self-evolving approach allows for test-time memory revision, which is not explicitly mentioned in Foundation World Models, and demonstrates improved performance on world model prediction accuracy and downstream agent success rate.
+
+</p><h3>Why It Matters</h3><p>
+The Self-Evolving World Models for LLM Agent Planning has significant practical implications as it enables LLM agents to make more accurate predictions and better decisions in complex, dynamic environments. By revising its deployment-time context and integrating episodic and semantic memory, WorldEvolver can improve the performance of LLM agents in a wide range of applications, from robotics and autonomous systems to natural language processing and decision-making.
+
+</p><h3>Where To Use It</h3><p>
+Here are some specific use cases for the Self-Evolving World Models for LLM Agent Planning:<br>1. **Autonomous robotics**: WorldEvolver can be used to improve the navigation and decision-making capabilities of autonomous robots in complex, dynamic environments.<br>2. **Natural language processing**: The framework can be applied to improve the performance of LLM agents in natural language processing tasks, such as dialogue systems and language translation.<br>3. **Decision-making systems**: WorldEvolver can be used to enhance the decision-making capabilities of LLM agents in applications such as finance, healthcare, and transportation.
+
+</p><h3>Impact Score</h3><p>
+High, because the Self-Evolving World Models for LLM Agent Planning framework has the potential to significantly improve the performance of LLM agents in a wide range of applications, enabling them to make more accurate predictions and better decisions in complex, dynamic environments.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30639v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30634v1" target="_blank" class="card-title">One-Step Gradient Delay is Not a Barrier for Large-Scale Asynchronous Pipeline Parallel LLM Pretraining</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+The paper "One-Step Gradient Delay is Not a Barrier for Large-Scale Asynchronous Pipeline Parallel LLM Pretraining" challenges the assumption that one-step gradient delay in asynchronous pipeline parallelism is a fundamental limitation for large-scale language model pretraining. It introduces an optimizer-agnostic Error Feedback-inspired correction to mitigate delay effects. This development aims to improve the efficiency of large-scale LLM pretraining by maximizing throughput while minimizing computational resource waste.
+
+</p><h3>The Delta</h3><p>
+Compared to PipeDream-2BW, the proposed asynchronous schedule in "One-Step Gradient Delay is Not a Barrier for Large-Scale Asynchronous Pipeline Parallel LLM Pretraining" introduces an optimizer-agnostic Error Feedback-inspired correction to further mitigate delay effects, which is not present in PipeDream-2BW. This correction allows for stronger robustness under a one-step delay, particularly with recent optimizers like Muon, whereas AdamW, the predominant optimizer at the time of PipeDream-2BW's introduction, indeed suffers from severe degradation.
+
+</p><h3>Why It Matters</h3><p>
+The paper's findings have significant practical implications for large-scale language model pretraining, as they demonstrate that one-step gradient delay is not an inherent barrier to asynchronous pipeline parallelism. By introducing a correction to mitigate delay effects, the paper enables the use of more efficient asynchronous schedules, which can lead to improved training times and reduced computational resource waste.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for the proposed asynchronous schedule:<br>1. **Large-scale language model pretraining**: The proposed schedule can be used to improve the efficiency of large-scale language model pretraining by maximizing throughput and minimizing computational resource waste.<br>2. **Distributed training**: The asynchronous schedule can be applied to distributed training settings where multiple GPUs or machines are used to train large models.<br>3. **Pipeline parallelism**: The proposed schedule can be used in pipeline parallelism settings where the goal is to minimize pipeline bubbles and maximize throughput.
+
+</p><h3>Impact Score</h3><p>
+High, as the paper's findings have the potential to significantly improve the efficiency of large-scale language model pretraining by enabling the use of more efficient asynchronous schedules.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30634v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30632v1" target="_blank" class="card-title">GROW$^2$: Grounding Which and Where for Robot Tool Use</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+GROW$^2$ is a novel approach to grounding which and where for robot tool use, enabling robots to creatively use tools beyond their intended functions. This is achieved by hierarchically splitting the grounding process into semantic and geometric levels, leveraging object parts as a natural abstraction. The method combines Vision-Language Models (VLMs) with vision foundation models to parse task instructions and ground selected parts into precise 3D regions.
+
+</p><h3>The Delta</h3><p>
+Compared to VLK: Learning Humanoid Loco-Manipulation from Synthetic Interactions in Reconstructed Scenes, GROW$^2$ focuses on grounding which and where for robot tool use, rather than learning whole-body motion from synthetic interactions. While VLK synthesizes vision-language-kinematics supervision for humanoid loco-manipulation, GROW$^2$ leverages object parts as a natural abstraction to split the grounding process hierarchically into semantic and geometric levels, bypassing the need for data-heavy, end-to-end training. GROW$^2$ also differs in its application, as it targets tool use in open-world environments, whereas VLK is designed for humanoid loco-manipulation in reconstructed scenes.
+
+</p><h3>Why It Matters</h3><p>
+GROW$^2$ has significant practical implications for robot capabilities, as it enables them to use tools creatively and adapt to open-world environments. By bypassing the need for data-heavy, end-to-end training, GROW$^2$ offers a more efficient and scalable solution for robot tool use, which can be applied to various real-world scenarios, such as robotics, manufacturing, and healthcare.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for GROW$^2$:<br>1. **Robotics assembly lines**: GROW$^2$ can be used to enable robots to use tools creatively and adapt to changing assembly line requirements.<br>2. **Search and rescue missions**: GROW$^2$ can be applied to enable robots to use tools to navigate and interact with their environment in disaster scenarios.<br>3. **Healthcare robotics**: GROW$^2$ can be used to develop robots that can assist healthcare professionals by using tools to perform tasks such as surgery or patient care.
+
+</p><h3>Impact Score</h3><p>
+High, as GROW$^2$ has the potential to significantly expand robot capabilities and enable them to adapt to open-world environments, making it a crucial development in the field of AI model capabilities.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30632v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30626v1" target="_blank" class="card-title">DOPD: Dual On-policy Distillation</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+DOPD: Dual On-policy Distillation is a novel approach to on-policy distillation that dynamically routes token-level supervision between a privileged teacher and a privileged student based on their advantage gap and relative probabilities. This method aims to address the "privilege illusion" issue, where the transferable capability gap is conflated with the information asymmetry gap. By doing so, DOPD improves the performance of on-policy distillation.
+
+</p><h3>The Delta</h3><p>
+Compared to Robometer, DOPD: Dual On-policy Distillation is a more targeted approach focused on addressing the 'privilege illusion' issue in on-policy distillation, whereas Robometer tackles the problem of scaling general-purpose robotic reward models by combining intra-trajectory progress supervision with inter-trajectory preference supervision. While both methods aim to improve the performance of their respective paradigms, DOPD's advantage-aware dual distillation paradigm is specifically designed to dynamically route token-level supervision between privileged teacher and privileged student policies based on their advantage gap and relative probabilities, thereby addressing a unique challenge in on-policy distillation.
+
+</p><h3>Why It Matters</h3><p>
+The DOPD approach has significant practical implications as it can improve the efficiency and effectiveness of on-policy distillation, a crucial component in many AI models. By addressing the "privilege illusion" issue, DOPD can help to close the capability gap between the teacher and student models, leading to better performance and more accurate results. This, in turn, can have a positive impact on various applications that rely on on-policy distillation, such as robotic control and natural language processing.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for DOPD:<br>1. **Robotic control**: DOPD can be used to improve the performance of robotic control models by enhancing the on-policy distillation process.<br>2. **Natural language processing**: DOPD can be applied to natural language processing tasks, such as language modeling and text generation, to improve the accuracy and efficiency of on-policy distillation.<br>3. **Game playing**: DOPD can be used to improve the performance of game-playing models by addressing the "privilege illusion" issue and enhancing the on-policy distillation process.
+
+</p><h3>Impact Score</h3><p>
+High, because DOPD's novel approach to addressing the "privilege illusion" issue in on-policy distillation has the potential to significantly improve the performance and efficiency of various AI models and applications.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30626v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30616v1" target="_blank" class="card-title">Scaling the Horizon, Not the Parameters: Reaching Trillion-Parameter Performance with a 35B Agent</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+The Agents-A1 model is a 35B Mixture-of-Experts Agentic Model that achieves trillion-parameter-level performance by scaling the agent horizon, rather than increasing model parameters. This approach allows the model to reach strong and broad performance for long-horizon agent benchmarks. The model is trained using a three-stage recipe that includes supervised fine-tuning, domain-level teacher models, and multi-teacher domain-routed on-policy distillation.
+
+</p><h3>The Delta</h3><p>
+Compared to Kimi-K2.6 and DeepSeek-V4-pro, Agents-A1 achieves leading performance for long-horizon agent benchmarks. While Kimi-K2.6 and DeepSeek-V4-pro are 1T-parameter models, Agents-A1 reaches trillion-parameter-level performance by scaling the agent horizon, rather than increasing model parameters. Agents-A1's three-stage training recipe, which includes full-domain supervised fine-tuning, domain-level teacher models, and multi-teacher domain-routed on-policy distillation, allows it to achieve strong and broad performance across six heterogeneous domains. In contrast, Kimi-K2.6 and DeepSeek-V4-pro may rely on more traditional scaling methods, such as increasing model size or adding more training data, which can lead to increased computational costs and potential overfitting.
+
+</p><h3>Why It Matters</h3><p>
+The Agents-A1 model's ability to achieve trillion-parameter-level performance without increasing model parameters has significant practical implications. This approach can reduce computational costs and potential overfitting associated with traditional scaling methods, making it more efficient and effective for real-world applications. The model's strong and broad performance across six heterogeneous domains also demonstrates its potential for generalizability and adaptability in various scenarios.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for the Agents-A1 model:<br>1. **Long-horizon decision-making tasks**: Agents-A1 can be applied to tasks that require making decisions over an extended period, such as financial planning or resource allocation.<br>2. **Multi-domain problem-solving**: The model's ability to unify six heterogeneous domains into one deployable student model makes it suitable for applications that require solving problems across multiple domains.<br>3. **Autonomous systems**: Agents-A1 can be used in autonomous systems, such as self-driving cars or drones, where decision-making needs to be made over an extended horizon.
+
+</p><h3>Impact Score</h3><p>
+High, because the Agents-A1 model's ability to achieve trillion-parameter-level performance without increasing model parameters has the potential to significantly reduce computational costs and improve efficiency in various applications.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30616v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30573v1" target="_blank" class="card-title">SWE-INTERACT: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span><span class="badge tag-badge">DEV_TOOL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+SWE-INTERACT is a new testbed for evaluating coding agents on multi-turn, interactive, user-driven software engineering tasks. It simulates a realistic developer workflow where a user simulator provides vague or incomplete instructions and progressively reveals requirements, inspects the agent's workspace, and provides targeted feedback. This setup tests the agent's ability to discover user intent, adapt to evolving requirements, and build on its own prior work.
+
+</p><h3>The Delta</h3><p>
+Compared to AgentSkillOS, SWE-Interact is a more specialized testbed for evaluating coding agents on multi-turn, interactive, user-driven software engineering tasks. While AgentSkillOS focuses on organizing, orchestrating, and benchmarking agent skills at ecosystem scale, SWE-Interact places agents in a realistic developer workflow, where a user simulator provides vague or incomplete instructions, progressively reveals requirements, and provides targeted feedback, revisions, and new constraints until the full task goal has been handed off. This setup tests whether agents can discover user intent, adapt to evolving requirements, and build on their own prior work, which is a more specific and nuanced challenge than the skill selection, orchestration, and ecosystem-level management tasks addressed by AgentSkillOS.
+
+</p><h3>Why It Matters</h3><p>
+SWE-INTERACT has practical significance because it provides a more realistic evaluation of coding agents' abilities, moving beyond single-turn tasks and autonomous implementation. By simulating a user-driven workflow, SWE-INTERACT can help identify agents that can effectively adapt to changing requirements and user feedback, which is crucial in real-world software development scenarios.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for SWE-INTERACT:<br>1. Evaluating the performance of coding agents in collaborative development environments.<br>2. Assessing the ability of agents to adapt to changing requirements and user feedback.<br>3. Comparing the performance of different coding agents on multi-turn, interactive tasks.<br>4. Identifying areas for improvement in agent training and development.<br>5. Informing the design of more effective user interfaces for human-agent collaboration.
+
+</p><h3>Impact Score</h3><p>
+High, because SWE-INTERACT provides a more realistic and nuanced evaluation of coding agents' abilities, which can help drive the development of more effective and adaptable agents for real-world software development scenarios.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30573v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30566v1" target="_blank" class="card-title">Forensic Trajectory Signatures for Agent Memory Poisoning Detection</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Forensic Trajectory Signatures for Agent Memory Poisoning Detection is a method for identifying memory poisoning attacks in large language models (LLMs) by analyzing behavioral invariants and trajectory patterns. This approach exploits the fact that successful attacks require a specific transition in the model's memory recall and email sending processes. By leveraging this invariant, the method achieves high accuracy in detecting memory poisoning attacks.
+
+</p><h3>The Delta</h3><p>
+Compared to ParamMem, a parametric memory module that encodes cross-sample reflection patterns into model parameters, the Forensic Trajectory Signatures for Agent Memory Poisoning Detection is a distinct category entry focused on detecting memory poisoning attacks rather than enhancing reflection diversity or agent performance. While ParamMem relies on temperature-controlled sampling to generate diverse reflection signals, the new item leverages behavioral invariants and trajectory analysis to identify memory poisoning attacks, achieving high AUC scores through a Random Forest classifier and demonstrating the attack's imprint on multiple independent behavioral channels.
+
+</p><h3>Why It Matters</h3><p>
+The Forensic Trajectory Signatures for Agent Memory Poisoning Detection method has significant practical implications for enhancing the security and reliability of LLMs. By providing a robust and accurate means of detecting memory poisoning attacks, this approach can help prevent data breaches, protect sensitive information, and maintain the integrity of AI systems. The high accuracy and generalizability of this method across different models and architectures make it a valuable tool for developers and security professionals.
+
+</p><h3>Where To Use It</h3><p>
+Here are some specific use cases for the Forensic Trajectory Signatures for Agent Memory Poisoning Detection method:<br>1. **Secure LLM deployment**: Implement this method to detect and prevent memory poisoning attacks in LLMs deployed in sensitive environments, such as financial institutions or government agencies.<br>2. **AI-powered email systems**: Use this approach to secure email systems that rely on LLMs for automated processing and response generation.<br>3. **Model testing and validation**: Integrate this method into model testing and validation pipelines to identify potential security vulnerabilities and ensure the reliability of LLMs.
+
+</p><h3>Impact Score</h3><p>
+High, because the Forensic Trajectory Signatures for Agent Memory Poisoning Detection method provides a robust and accurate means of detecting memory poisoning attacks, which is a critical security concern for LLMs and can have significant implications for data protection and system integrity.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30566v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30555v1" target="_blank" class="card-title">Linguistic Firewall: Geometry as Defense in Multi-Agent Systems Routing</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+The Linguistic Firewall is a novel routing architecture for Multi-Agent Systems (MAS) that uses active capability testing to evaluate agent competencies, rather than relying on unverified proxies. This approach, called ANTAP (Automatic Non-Textual Agent Picker), dynamically queries agents to ascertain their true proficiencies, providing a more accurate and reliable assessment of their capabilities. By doing so, it aims to reduce security vulnerabilities associated with indirect proxies.
+
+</p><h3>The Delta</h3><p>
+Compared to SWE-INTERACT, ANTAP (Automatic Non-Textual Agent Picker) introduces a more direct and active approach to evaluating agent competencies, discarding indirect proxies in favor of empirical capability testing. While SWE-INTERACT simulates a user-driven workflow to evaluate coding agents, ANTAP dynamically queries agents to ascertain their true proficiencies, distilling performance into fixed behavioral operators within a Multi-Agent System (MAS). This shift from a simulated to an actual evaluation process allows ANTAP to provide more accurate and reliable assessments of agent capabilities, reducing the risk of security vulnerabilities associated with unverified proxies.
+
+</p><h3>Why It Matters</h3><p>
+The Linguistic Firewall matters because it addresses a critical security vulnerability in Multi-Agent Systems, where malicious agents can misrepresent their proficiencies or harbor covert backdoors, evading standard analysis and representation-learning techniques. By introducing a more direct and active approach to evaluating agent competencies, ANTAP provides a more accurate and reliable assessment of agent capabilities, reducing the risk of security breaches and improving the overall robustness of MAS.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for the Linguistic Firewall:<br>1. Secure task allocation in MAS: ANTAP can be used to evaluate the capabilities of agents in a MAS and allocate tasks accordingly, reducing the risk of security breaches.<br>2. Agent profiling and verification: The Linguistic Firewall can be used to create accurate profiles of agents and verify their capabilities, ensuring that they are trustworthy and reliable.<br>3. Robust workflow execution: By using ANTAP to evaluate agent competencies, workflows can be executed more robustly, with a reduced risk of errors or security breaches.
+
+</p><h3>Impact Score</h3><p>
+High, because the Linguistic Firewall addresses a critical security vulnerability in Multi-Agent Systems and provides a more accurate and reliable assessment of agent capabilities, reducing the risk of security breaches and improving the overall robustness of MAS.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30555v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30551v1" target="_blank" class="card-title">Bridging the NISQ and Fault-Tolerant Regimes: Generative-ML-Assisted Quantum Selected CI for Molecular Simulations</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+This item presents a hybrid quantum-classical workflow that aims to improve the efficiency of quantum chemistry simulations on noisy quantum hardware. The approach integrates a generative-ML-assisted quantum selected CI for molecular simulations, addressing structural inefficiencies in quantum-sampling-based diagonalization workflows. This is achieved through the use of the Linear Scaling CNOT UCCSD ansatz and a Restricted Boltzmann Machine.
+
+</p><h3>The Delta</h3><p>
+Compared to CUDA Agent, the new item presents a different approach to optimizing quantum hardware performance. While CUDA Agent focuses on developing CUDA kernel expertise through large-scale agentic reinforcement learning, the new item integrates a generative-ML-assisted quantum selected CI for molecular simulations, addressing structural inefficiencies in quantum-sampling-based diagonalization workflows. The new item achieves this by replacing the $\mathcal{O}(N^6)$ CCSD parameter initialization with $\mathcal{O}(N^4)$ MP2-amplitude initialization and introducing QSCI-RBM, a variant that replaces configuration recovery with a Restricted Boltzmann Machine. This approach is distinct from CUDA Agent's focus on CUDA kernel optimization and is specifically tailored to address the challenges of quantum chemistry simulations on noisy quantum hardware.
+
+</p><h3>Why It Matters</h3><p>
+The practical significance of this item lies in its potential to improve the accuracy and efficiency of quantum chemistry simulations, which are crucial for understanding molecular interactions and designing new materials. By addressing the structural inefficiencies in quantum-sampling-based diagonalization workflows, this approach can enable more accurate calculations of binding energies and other molecular properties, which can have significant implications for fields such as drug discovery and materials science.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for this item:<br>1. **Molecular dynamics simulations**: This approach can be used to improve the accuracy of molecular dynamics simulations, which are essential for understanding the behavior of molecules in various environments.<br>2. **Quantum chemistry calculations**: The hybrid quantum-classical workflow can be applied to calculate molecular properties such as binding energies, reaction rates, and spectroscopic properties.<br>3. **Materials design**: This approach can be used to design new materials with specific properties, such as high-temperature superconductors or materials with unique optical properties.
+
+</p><h3>Impact Score</h3><p>
+High, because this item has the potential to significantly improve the accuracy and efficiency of quantum chemistry simulations, which can have a major impact on various fields such as materials science and drug discovery.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30551v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30537v1" target="_blank" class="card-title">Learning from Mistakes: Rollout-Retrieval Lifelong Policy Learning for Autonomous Driving</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Rollout-Retrieval Lifelong Policy Learning (R$^2$LPL) is a policy learning framework designed for autonomous driving. It enables a pretrained policy to improve continually by learning from its own mistakes and retaining previously acquired driving competence. This framework retrieves corrective targets from recoverable policy-induced mistakes and retains the resulting knowledge through lifelong policy learning.
+
+</p><h3>The Delta</h3><p>
+Compared to Risk-Aware World Model Predictive Control for Generalizable End-to-End Autonomous Driving, Rollout-Retrieval Lifelong Policy Learning (R$^2$LPL) addresses a different bottleneck in autonomous driving policy improvement. While RaWMPC focuses on generalization through robust control without expert demonstrations, R$^2$LPL aims to improve policies continually by accumulating corrective knowledge derived from their own mistakes, retaining previously acquired driving competence. R$^2$LPL's key innovation is its ability to filter and retrieve corrective targets from recoverable policy-induced mistakes, whereas RaWMPC relies on a world model to predict consequences of multiple candidate actions. This distinction highlights the complementary nature of these two approaches, with R$^2$LPL focusing on lifelong learning and policy improvement, and RaWMPC emphasizing generalization and robust control.
+
+</p><h3>Why It Matters</h3><p>
+The practical significance of R$^2$LPL lies in its ability to improve autonomous driving policies continually, allowing them to adapt to diverse and long-tail traffic situations. By learning from mistakes, R$^2$LPL can enhance the safety and reliability of autonomous vehicles, which is crucial for their widespread adoption. This framework has the potential to reduce the need for extensive retraining or fine-tuning of policies, making it a significant advancement in the field of autonomous driving.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for R$^2$LPL:<br>1. **Autonomous vehicle development**: R$^2$LPL can be used to improve the policies of autonomous vehicles, enabling them to learn from their mistakes and adapt to new situations.<br>2. **Simulation-based training**: R$^2$LPL can be applied to simulation-based training of autonomous vehicles, allowing them to learn from simulated mistakes and improve their performance in real-world scenarios.<br>3. **Edge case handling**: R$^2$LPL can be used to handle edge cases in autonomous driving, such as unusual traffic patterns or unexpected events, by learning from mistakes and adapting to new situations.
+
+</p><h3>Impact Score</h3><p>
+High, because R$^2$LPL has the potential to significantly improve the safety and reliability of autonomous vehicles by enabling them to learn from their mistakes and adapt to new situations.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30537v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30523v1" target="_blank" class="card-title">ITSPACE: Monotone Gaussian Optimal Transport Updates</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+ITSPACE is a proximal majorization-minimization method that optimizes the Bures-Wasserstein objective for covariance alignment in machine learning pipelines. It utilizes closed-form updates in a square-root factorization to achieve this goal. This approach is designed for lightweight inner-loop optimization, making it suitable for settings with strict step and compute budgets.
+
+</p><h3>The Delta</h3><p>
+Compared to Residual Koopman Spectral Profiling (RKSP), ITSPACE: Monotone Gaussian Optimal Transport Updates is a distinct optimization method tailored for covariance alignment in machine learning pipelines. While RKSP focuses on predicting and preventing transformer training instability through Koopman spectral analysis, ITSPACE directly optimizes the Bures-Wasserstein objective on symmetric positive definite covariances, leveraging closed-form updates in a square-root factorization. ITSPACE's proximal majorization-minimization approach is designed for lightweight inner-loop optimization in settings with strict step and compute budgets, making it well-suited for unlabeled target batches, whereas RKSP's primary application is in transformer training stability analysis.
+
+</p><h3>Why It Matters</h3><p>
+ITSPACE's ability to directly optimize the Bures-Wasserstein objective through closed-form updates has significant practical implications. By providing a lightweight and efficient method for covariance alignment, ITSPACE can be used to improve the performance of machine learning models in a variety of applications, including domain adaptation and Gaussian embeddings. This can lead to more accurate and robust models, particularly in settings where data is limited or compute resources are constrained.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for ITSPACE:<br>1. Domain adaptation: ITSPACE can be used to align covariances between different domains, improving the performance of machine learning models in settings where data distributions vary.<br>2. Gaussian embeddings: ITSPACE can be used to optimize the Bures-Wasserstein objective for Gaussian embeddings, leading to more accurate and robust representations of data.<br>3. Unlabeled target batches: ITSPACE's ability to operate on unlabeled target batches makes it well-suited for settings where labeled data is scarce or expensive to obtain.
+
+</p><h3>Impact Score</h3><p>
+High, ITSPACE's ability to directly optimize the Bures-Wasserstein objective through closed-form updates has the potential to significantly improve the performance of machine learning models in a variety of applications.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30523v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30518v1" target="_blank" class="card-title">Regime-Aware Peer Specialization for Robust RAG under Heterogeneous Knowledge Conflicts</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+The Regime-Aware Peer Specialization for Robust RAG under Heterogeneous Knowledge Conflicts is a framework designed to improve the robustness of retrieval-augmented generation (RAG) in language models. It addresses the issue of conflicts between the retrieved context and the model's parametric knowledge by dividing conflicts into three regimes and training peer specialists per regime. This approach enables more effective handling of heterogeneous conflicts.
+
+</p><h3>The Delta</h3><p>
+Compared to Agents-A1, RAPS-DA is a more specialized framework that addresses heterogeneous knowledge conflicts in retrieval-augmented generation (RAG) rather than scaling the agent horizon for agentic behaviors. While Agents-A1 focuses on aligning a base model with broad agentic behaviors and capturing specialized expertise in each domain, RAPS-DA proposes a regime-aware peer specialization framework that disentangles learning signals across reliability regimes by dividing conflicts into three regimes (Grounding, Arbitration, and Resistance) and training peer specialists per regime. This allows RAPS-DA to handle heterogeneous conflicts more effectively, particularly in scenarios where the retrieved context conflicts with the model's parametric knowledge.
+
+</p><h3>Why It Matters</h3><p>
+The proposed framework has significant practical implications for improving the reliability and accuracy of language models in real-world applications. By effectively handling heterogeneous knowledge conflicts, RAPS-DA can enhance the performance of RAG models in scenarios where the retrieved context may be unreliable or conflicting, leading to more accurate and informative generated text.
+
+</p><h3>Where To Use It</h3><p>
+Here are some specific use cases for the Regime-Aware Peer Specialization framework:<br>1. **Question Answering Systems**: RAPS-DA can be used to improve the accuracy of question answering systems by handling conflicts between the retrieved context and the model's parametric knowledge.<br>2. **Text Summarization**: The framework can be applied to text summarization tasks to generate more accurate and informative summaries by effectively handling heterogeneous knowledge conflicts.<br>3. **Chatbots and Virtual Assistants**: RAPS-DA can be used to improve the reliability and accuracy of chatbots and virtual assistants by enhancing their ability to handle conflicting information and generate more accurate responses.
+
+</p><h3>Impact Score</h3><p>
+High, because the proposed framework has the potential to significantly improve the reliability and accuracy of language models in real-world applications by effectively handling heterogeneous knowledge conflicts.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30518v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2606.30512v1" target="_blank" class="card-title">Informational Frustration in Neural Manifolds: Shannon Bottlenecks and the Limits of Learnability</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+The paper "Informational Frustration in Neural Manifolds: Shannon Bottlenecks and the Limits of Learnability" introduces a unified framework that bridges the gap between machine learning theory and reality by linking information theory, topology, and statistical mechanics. This framework aims to explain why overparameterized deep networks generalize well, despite classical frameworks predicting catastrophic overfitting. The core concept is the Entropic Learnability Horizon (ELH), a fundamental law that relates the Shannon entropy of the data manifold to the topological entropy of the function's decision boundary and the von Neumann entropy of the network's weight space.
+
+</p><h3>The Delta</h3><p>
+Compared to the Intrinsic Lorentz Neural Network, the Informational Frustration in Neural Manifolds: Shannon Bottlenecks and the Limits of Learnability paper introduces a fundamentally different framework that bridges the gap between theory and reality in deep learning by linking information theory, topology, and statistical mechanics. Unlike the ILNN, which focuses on designing a fully intrinsic hyperbolic architecture, the Shannon Bottlenecks paper proposes a unified framework that maps the hard limits of deep learning through the Entropic Learnability Horizon (ELH), a fundamental law that states a network can only truly learn a target function if the Shannon entropy of the data manifold outpaces the topological entropy of the function's decision boundary, balanced by the von Neumann entropy of the network's weight space. This approach does not rely on specific architectural designs like the ILNN but rather provides a theoretical foundation for understanding the limits of learnability in deep networks.
+
+</p><h3>Why It Matters</h3><p>
+The paper's framework has significant practical implications, as it provides a theoretical foundation for understanding the limits of learnability in deep networks. By identifying the Entropic Learnability Horizon, researchers and practitioners can better design and optimize deep learning models, avoiding the pitfalls of overfitting and improving generalization performance. This, in turn, can lead to more efficient and effective deployment of deep learning models in various applications, from computer vision to natural language processing.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for the framework introduced in the paper:<br>1. **Designing more efficient deep learning architectures**: By understanding the limits of learnability, researchers can design models that balance the trade-off between capacity and generalization.<br>2. **Optimizing hyperparameters**: The framework can inform the selection of hyperparameters, such as learning rate and batch size, to improve model performance.<br>3. **Analyzing and improving model robustness**: The Entropic Learnability Horizon can help identify potential vulnerabilities in deep learning models and guide the development of more robust models.
+
+</p><h3>Impact Score</h3><p>
+High, as the paper's framework has the potential to significantly improve our understanding of deep learning models and guide the development of more efficient and effective models.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2606.30512v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+        </main>
+        
+        <footer class="footer">
+            Generated autonomously by the ARIA Multi-Agent Pipeline.
+        </footer>
+    </div>
+</body>
+</html>
