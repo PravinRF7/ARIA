@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARIA Radar | 2026-07-21</title>
+    <style>
+        :root {
+            --bg-main: #0d1117;
+            --bg-card: #161b22;
+            --border: #30363d;
+            --text-primary: #e6edf3;
+            --text-secondary: #8b949e;
+            --accent: #58a6ff;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        header {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+        h1 { font-size: 28px; font-weight: 600; margin-bottom: 8px; display: flex; align-items: center; gap: 10px; }
+        .meta-stats { color: var(--text-secondary); font-size: 14px; }
+        
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 24px;
+            margin-bottom: 24px;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .card:hover {
+            border-color: #8b949e;
+            transform: translateY(-2px);
+        }
+        
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 16px;
+            gap: 16px;
+        }
+        
+        .card-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--accent);
+            text-decoration: none;
+            line-height: 1.3;
+        }
+        .card-title:hover { text-decoration: underline; }
+        
+        .badges {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 12px;
+        }
+        
+        .badge {
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .tag-badge {
+            background: rgba(139, 148, 158, 0.1);
+            border: 1px solid rgba(139, 148, 158, 0.2);
+            color: var(--text-secondary);
+        }
+        
+        .analysis-content {
+            font-size: 14px;
+            color: #c9d1d9;
+        }
+        
+        .analysis-content h3 {
+            color: var(--text-primary);
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin: 16px 0 6px 0;
+            color: var(--text-secondary);
+        }
+        
+        .analysis-content p, .analysis-content ul {
+            margin-bottom: 12px;
+        }
+        
+        .analysis-content ul {
+            padding-left: 20px;
+        }
+        
+        .source-meta {
+            margin-top: 20px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            font-size: 12px;
+            color: var(--text-secondary);
+            display: flex;
+            gap: 16px;
+        }
+        
+        .footer {
+            margin-top: 60px;
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-secondary);
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛰️ ARIA Intelligence Radar</h1>
+            <div class="meta-stats">
+                2026-07-21 &nbsp;•&nbsp; 20 Items Analyzed &nbsp;•&nbsp; 20 High-Impact Signals
+            </div>
+        </header>
+
+        <main>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://news.ycombinator.com/item?id=48968606" target="_blank" class="card-title">Show HN: I replaced a $120k bowling center system with $1,600 in ESP32s</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span><span class="badge tag-badge">DEV_TOOL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+The item discusses a project where a bowling center's scoring system, originally costing $120,000, was replaced with a new system based on ESP32 microcontrollers at a cost of $1,600. This replacement showcases a significant reduction in cost while maintaining the functionality of the original system. The new system utilizes advancements in microcontroller technology to achieve this cost savings.
+
+</p><h3>The Delta</h3><p>
+Compared to the 2008 bowling center system costing six figures, the $1,600 ESP32-based system represents a significant reduction in cost, with a price decrease of approximately 73% over nearly two decades. This decrease in cost is likely due to advancements in microcontroller technology, such as the ESP32, which has improved processing power and reduced component costs, making it possible to replicate complex systems like the bowling center's scorekeeping and pin detection at a fraction of the original cost.
+
+</p><h3>Why It Matters</h3><p>
+The practical significance of this project lies in its demonstration of how modern microcontroller technology can be leveraged to create cost-effective solutions for complex systems, potentially disrupting traditional industries and business models. This innovation can have far-reaching implications for various sectors, from entertainment to manufacturing, by providing affordable alternatives to expensive legacy systems.
+
+</p><h3>Where To Use It</h3><p>
+Here are some specific use cases for ESP32-based systems:<br>1. **Retrofits for legacy entertainment systems**: Replacing outdated scoring systems in bowling centers, arcades, or other recreational facilities with modern, cost-effective alternatives.<br>2. **Industrial automation**: Utilizing ESP32 microcontrollers to develop custom control systems for manufacturing equipment, reducing costs and improving efficiency.<br>3. **Smart home and building automation**: Implementing ESP32-based solutions for automating lighting, security, and climate control systems in residential and commercial properties.
+
+</p><h3>Impact Score</h3><p>
+High, because the project demonstrates a significant reduction in cost for a complex system, showcasing the potential for widespread adoption of ESP32-based solutions in various industries.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: HACKERNEWS</span>
+                    <span>🔗 <a href="https://news.ycombinator.com/item?id=48968606" target="_blank" style="color: var(--text-secondary);">news.ycombinator.com</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://unslop.run/blog/measuring-ai-writing-on-arxiv" target="_blank" class="card-title">How we measured AI writing across arXiv, and where the measurement breaks</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+This item discusses a project that measured AI writing across arXiv, a popular online repository of electronic preprints, and identifies areas where the measurement approach breaks down. The project aims to understand the prevalence and characteristics of AI-generated content on the platform. The findings and limitations of the measurement approach are presented in a blog post.
+
+</p><h3>The Delta</h3><p>
+**First appearance in ARIA's radar — no predecessor on record.**
+
+</p><h3>Why It Matters</h3><p>
+The project's findings have practical significance because they can inform the development of more effective methods for detecting AI-generated content, which is essential for maintaining the integrity of academic and scientific publishing. By understanding where the measurement breaks down, researchers and developers can improve their approaches to identifying and mitigating potential biases or manipulations introduced by AI-generated content.
+
+</p><h3>Where To Use It</h3><p><br>1. Academic publishing platforms can use the project's findings to develop more effective methods for detecting AI-generated content and maintaining the integrity of published research.<br>2. AI model developers can use the project's insights to improve their models' ability to generate high-quality, human-like content that can pass detection tests.<br>3. Researchers studying the impact of AI on scientific publishing can use the project's data and methods to inform their own investigations.
+
+</p><h3>Impact Score</h3><p>
+High, because the project's findings have the potential to significantly impact the development of methods for detecting AI-generated content and maintaining the integrity of academic and scientific publishing.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: HACKERNEWS</span>
+                    <span>🔗 <a href="https://unslop.run/blog/measuring-ai-writing-on-arxiv" target="_blank" style="color: var(--text-secondary);">unslop.run</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://github.com/diegosouzapw/OmniRoute" target="_blank" class="card-title">diegosouzapw/OmniRoute</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span><span class="badge tag-badge">DEV_TOOL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+OmniRoute is a free MIT AI gateway that provides a unified endpoint for accessing over 268 providers and 500 models, including popular ones like Claude, GPT, and Gemini. It is built using TypeScript and has gained significant traction with 22,948 total stars on GitHub. This gateway is designed to work seamlessly with various AI tools and models.
+
+</p><h3>The Delta</h3><p>
+Compared to the MCP server that reduces Claude Code context consumption by 98%, the OmniRoute offers a more comprehensive solution with a wider range of integrations, including 268+ providers, 500+ models, and support for multiple AI gateways such as Claude Code, Codex, Cursor, Cline & Copilot. Additionally, OmniRoute provides quota-aware auto-fallback, RTK+Caveman compression, and multimodal capabilities, making it a more versatile and feature-rich tool for developers.
+
+</p><h3>Why It Matters</h3><p>
+OmniRoute's significance lies in its ability to simplify the integration of multiple AI providers and models into a single endpoint, making it easier for developers to build and deploy AI-powered applications. This can lead to increased productivity, reduced development time, and improved overall efficiency.
+
+</p><h3>Where To Use It</h3><p>
+Here are some specific use cases for OmniRoute:<br>1. Building AI-powered chatbots that can leverage multiple models and providers for improved conversational capabilities.<br>2. Developing desktop or web applications that require access to a wide range of AI models for tasks like text generation, language translation, or image recognition.<br>3. Creating multimodal applications that can handle different types of input and output, such as text, images, or audio.
+
+</p><h3>Impact Score</h3><p>
+High, because OmniRoute's comprehensive integration of multiple AI providers and models, along with its quota-aware auto-fallback and compression capabilities, makes it a highly versatile and efficient tool for developers building AI-powered applications.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: GITHUB</span>
+                    <span>🔗 <a href="https://github.com/diegosouzapw/OmniRoute" target="_blank" style="color: var(--text-secondary);">github.com</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18237v1" target="_blank" class="card-title">The Many Senses of Visual Similarity: A Text-Prompted Image Perceptual Metric</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+The Many Senses of Visual Similarity is a novel approach to measuring visual similarity between images, taking into account multiple aspects such as shape and color. This approach introduces a large-scale dataset of human similarity judgments over image triplets, annotated across multiple semantic aspects of similarity. The goal is to improve perceptual similarity metrics in vision-language models (VLMs) by conditioning on specific aspects of similarity.
+
+</p><h3>The Delta</h3><p>
+Compared to the Scale Can't Overcome Pragmatics: The Impact of Reporting Bias on Vision-Language Reasoning, the Many Senses of Visual Similarity: A Text-Prompted Image Perceptual Metric introduces a novel approach to addressing the limitations of existing vision-language models (VLMs) by leveraging a large-scale dataset of human similarity judgments over image triplets, where each triplet is annotated across multiple, free-form semantic aspects of similarity. Unlike the Scale Can't Overcome Pragmatics study, which focuses on the reporting bias in VLM training data and its impact on reasoning capabilities, the Many Senses of Visual Similarity study aims to improve the perceptual similarity metrics of VLMs by conditioning on specific aspects of similarity, such as shape and color, and demonstrates the effectiveness of its approach through benchmarking and fine-tuning a VLM to produce the Text-Prompted Image Perceptual Similarity (TPIPS) metric.
+
+</p><h3>Why It Matters</h3><p>
+The Many Senses of Visual Similarity approach has significant practical implications, as it enables more accurate and nuanced measurements of visual similarity between images. This can be particularly useful in applications such as image retrieval, search, and evaluation, where existing metrics may not capture the full range of human perception. By conditioning on specific aspects of similarity, the TPIPS metric can provide more reliable and generalizable results, unlocking new capabilities in text-guided retrieval, compositional search, and fine-grained evaluation.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for the Many Senses of Visual Similarity approach:<br>1. **Image retrieval systems**: The TPIPS metric can be used to improve the accuracy of image retrieval systems, allowing users to search for images based on specific aspects of similarity.<br>2. **Computer vision applications**: The approach can be applied to various computer vision tasks, such as object detection, segmentation, and tracking, where accurate measurements of visual similarity are crucial.<br>3. **Multimedia analysis**: The TPIPS metric can be used to analyze and evaluate multimedia content, such as videos and images, in a more nuanced and human-like way.
+
+</p><h3>Impact Score</h3><p>
+High, because the Many Senses of Visual Similarity approach has the potential to significantly improve the accuracy and reliability of visual similarity measurements in various applications, unlocking new capabilities in text-guided retrieval, compositional search, and fine-grained evaluation.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18237v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18236v1" target="_blank" class="card-title">Patch Policy: Efficient Embodied Control via Dense Visual Representations</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Patch Policy is a novel approach to embodied control in robotics, leveraging dense visual representations from Vision Transformers (ViTs) to improve the efficiency of transformer-based policies. This method enables the direct consumption of pre-trained patch tokens without the need for a full vision-language model backbone, reducing computational overhead. By doing so, it provides a more efficient and lightweight solution for robot learning.
+
+</p><h3>The Delta</h3><p>
+Compared to Robometer, Patch Policy represents a significant shift in focus from reward modeling to efficient embodied control via dense visual representations. While Robometer scales general-purpose robotic reward models by leveraging trajectory comparisons, Patch Policy closes the gap in utilizing dense pre-trained patch tokens for transformer-based policies, enabling them to attend over many patch tokens per observation without the computational overhead of a full vision-language model backbone. This architectural extension results in a lightweight, fast, and more efficient approach to embodied control, distinct from Robometer's emphasis on reward modeling and trajectory comparisons.
+
+</p><h3>Why It Matters</h3><p>
+The practical significance of Patch Policy lies in its ability to efficiently utilize pre-trained dense visual features, allowing for more accurate and fine-grained control in robotics. This approach has the potential to improve the performance of robot learning systems, enabling them to better navigate and interact with their environment. By reducing the computational overhead associated with vision-language models, Patch Policy can also facilitate the deployment of more efficient and scalable robotic systems.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for Patch Policy:<br>1. **Robotics navigation**: Patch Policy can be used to improve the navigation capabilities of robots, allowing them to better understand and interact with their environment.<br>2. **Manipulation tasks**: The efficient embodied control provided by Patch Policy can be applied to various manipulation tasks, such as grasping and object manipulation.<br>3. **Autonomous systems**: Patch Policy can be integrated into autonomous systems, such as self-driving cars or drones, to enhance their perception and control capabilities.
+
+</p><h3>Impact Score</h3><p>
+High, as Patch Policy offers a significant improvement in the efficiency and scalability of embodied control in robotics, with the potential to enhance the performance of various robotic systems and applications.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18236v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18235v1" target="_blank" class="card-title">Automated Discovery Has No Universally Superior Harness</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Automated discovery systems, such as OpenEvolve and TTT-Discover, are composite systems that combine several design choices to facilitate autonomous discovery. However, these systems are often evaluated using too few independent trials, making it difficult to distinguish methodological improvements from run-to-run variance. This paper systematically decomposes and evaluates these systems to better understand their performance.
+
+</p><h3>The Delta</h3><p>
+Compared to AgentSkillOS, the Automated Discovery Has No Universally Superior Harness presents a fundamentally different approach to harnessing autonomous discovery systems. While AgentSkillOS focuses on organizing and orchestrating agent skills at ecosystem scale, the new item systematically decomposes existing harnesses into their constituent components and evaluates their performance across multiple model-problem pairs. The key delta lies in the evaluation methodology, where the new item uses repeated-trial statistical analysis and more than 3.1 million LLM rollouts to assess the generalization problem of discovery harnesses, whereas AgentSkillOS relies on a benchmark of 30 artifact-rich tasks and LLM-based pairwise evaluation.
+
+</p><h3>Why It Matters</h3><p>
+The findings of this paper have significant practical implications, as they suggest that the choice of discovery harness should be viewed as a hyperparameter that needs to be tailored to the specific problem at hand, rather than a universal recipe. This means that developers and researchers should be cautious when selecting a harness and consider the specific requirements of their project, rather than relying on a single, supposedly superior approach.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for the insights from this paper:<br>1. **Model selection**: When selecting a model for a specific problem, consider the discovery harness as a hyperparameter that needs to be optimized.<br>2. **Hyperparameter tuning**: Use the results of this paper to inform the hyperparameter tuning process, taking into account the specific model-problem pair.<br>3. **Autonomous discovery system development**: When developing new autonomous discovery systems, consider the evaluation methodology used in this paper to assess the generalization problem of discovery harnesses.
+
+</p><h3>Impact Score</h3><p>
+High, because the paper's findings challenge the common assumption that a single discovery harness can be universally superior, and instead suggest that harness choice should be tailored to the specific problem at hand.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18235v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18232v1" target="_blank" class="card-title">It's Not What You Say, It's How You Say It: Evaluating LLM Responses to Expressions of Belief</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+This research paper introduces a typology to evaluate how large language models (LLMs) respond to different expressions of belief, considering factors such as form, evidentiality, epistemic stance, and tone. The goal is to systematically assess how these expressions influence whether LLMs follow context or prior knowledge. The study evaluates 16 LLMs with varying architectures, scales, and training stages.
+
+</p><h3>The Delta</h3><p>
+Compared to the Recursive Think-Answer Process (R-TAP) for LLMs and VLMs, the work on "It's Not What You Say, It's How You Say It: Evaluating LLM Responses to Expressions of Belief" introduces a typology to systematically evaluate how different expressions of belief affect whether models follow context versus prior knowledge. While R-TAP focuses on improving the accuracy of model responses through iterative reasoning cycles and confidence evaluation, the new work targets the nuances of user expressions and their impact on LLMs, proposing a more fine-grained approach to understanding and responding to user input. The new work evaluates 16 LLMs across various architectures, scales, and training stages, whereas R-TAP primarily focuses on enhancing the performance of single-pass inference methods.
+
+</p><h3>Why It Matters</h3><p>
+This research has significant practical implications for the development of more sophisticated and context-aware LLMs. By understanding how different expressions of belief affect LLM responses, developers can design more effective and user-friendly interfaces that take into account the nuances of human communication. This can lead to improved performance in applications such as conversational AI, language translation, and text summarization.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for this research:<br>1. **Conversational AI**: Implementing the typology in conversational AI systems to better understand and respond to user expressions of belief.<br>2. **Language Translation**: Using the research to improve language translation systems that need to account for nuances in user expressions.<br>3. **Text Summarization**: Applying the findings to text summarization tasks that require understanding the context and tone of user input.<br>4. **Virtual Assistants**: Integrating the typology into virtual assistants to enhance their ability to respond to user queries and expressions of belief.
+
+</p><h3>Impact Score</h3><p>
+High, because this research has the potential to significantly improve the performance and user experience of LLMs in a wide range of applications, from conversational AI to language translation and text summarization.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18232v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18199v1" target="_blank" class="card-title">PPL-Factory: Task-Aware and Budget-Aware Data Selection from Language Modeling to Reasoning</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span><span class="badge tag-badge">OPEN_SOURCE</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+PPL-Factory is a novel data selection framework designed for large language models, focusing on selecting the most informative training samples to reduce computational costs while maintaining downstream performance. This framework combines task-aware perplexity-based scores with data budget-aware selection criteria, making it a unique approach in the field of natural language processing. By doing so, PPL-Factory aims to optimize the fine-tuning process of large language models.
+
+</p><h3>The Delta</h3><p>
+Compared to Reasoning Core: A Scalable Procedural Data Generation Suite for Symbolic Pre-training and Post-Training, PPL-Factory: Task-Aware and Budget-Aware Data Selection from Language Modeling to Reasoning differs in its focus on data selection rather than procedural data generation. While Reasoning Core generates verifiable symbolic reasoning data, PPL-Factory selects informative training samples from existing data to reduce computational cost while preserving downstream performance. PPL-Factory's task-aware perplexity-based scores and data budget-aware selection criteria enable it to outperform other state-of-the-art data selection methods, whereas Reasoning Core's procedural generation suite is designed for symbolic pre-training and post-training.
+
+</p><h3>Why It Matters</h3><p>
+The practical significance of PPL-Factory lies in its ability to significantly reduce the computational costs associated with fine-tuning large language models, without compromising their performance. By selecting only the most informative training samples, PPL-Factory can help mitigate the environmental impact of training these models, while also making them more accessible to researchers and organizations with limited computational resources. This can have a substantial impact on the development and deployment of AI models, particularly in resource-constrained environments.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for PPL-Factory:<br>1. **Low-resource language model fine-tuning**: PPL-Factory can be used to select the most informative training samples for fine-tuning large language models in low-resource settings, such as languages with limited datasets.<br>2. **Efficient pre-training**: PPL-Factory can be applied to pre-training tasks to reduce the computational costs and environmental impact associated with training large language models from scratch.<br>3. **Domain adaptation**: PPL-Factory can be used to adapt pre-trained language models to new domains or tasks, by selecting the most informative training samples from the target domain.
+
+</p><h3>Impact Score</h3><p>
+High, PPL-Factory has the potential to significantly reduce the computational costs and environmental impact associated with training large language models, while maintaining their performance, making it a highly impactful contribution to the field of natural language processing.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18199v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18198v1" target="_blank" class="card-title">Three-Body Scattering for Generative Modeling</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span><span class="badge tag-badge">OPEN_SOURCE</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Three-Body Scattering for Generative Modeling is a novel approach to generative modeling that utilizes three-body scattering to induce sample-level motion and provide direct regression supervision. This method differs from traditional generative models that rely on adversarial critics or prescribed noise-to-data paths. It introduces a new way of generating samples by leveraging the energy distance between distributions.
+
+</p><h3>The Delta</h3><p>
+Compared to the Robometer, Three-Body Scattering for Generative Modeling differs in its application domain, as Robometer is a reward modeling framework for robotics, whereas Three-Body Scattering is a generative modeling technique. However, both methods involve learning from complex data distributions, with Robometer using trajectory comparisons to impose global ordering constraints and Three-Body Scattering using the energy distance to induce sample-level motion. In terms of scalability, Robometer is designed to handle large-scale robotics datasets, whereas Three-Body Scattering achieves state-of-the-art results on ImageNet-256 with a batch size of B frozen-target events, indicating that it can efficiently process large datasets.
+
+</p><h3>Why It Matters</h3><p>
+The practical significance of Three-Body Scattering for Generative Modeling lies in its ability to efficiently generate high-quality samples, as evidenced by its state-of-the-art results on ImageNet-256. This method has the potential to revolutionize the field of generative modeling by providing a new and innovative approach to sample generation, which can be applied to various domains such as computer vision, robotics, and natural language processing.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for Three-Body Scattering for Generative Modeling:<br>1. **Image generation**: This method can be used to generate high-quality images for various applications such as image synthesis, image editing, and computer vision.<br>2. **Data augmentation**: Three-Body Scattering can be used to generate new samples for data augmentation, which can improve the performance of machine learning models.<br>3. **Robotics**: This method can be applied to robotics to generate samples for reinforcement learning, imitation learning, or robotics simulation.
+
+</p><h3>Impact Score</h3><p>
+High, because it achieves state-of-the-art results on ImageNet-256 and has the potential to revolutionize the field of generative modeling by providing a new and innovative approach to sample generation.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18198v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18149v1" target="_blank" class="card-title">Differentiable Logic Gate Networks for Low-Latency EEG Classification on Edge Devices</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Differentiable Logic Gate Networks (Diff-Logic) is a novel approach to real-time EEG classification on edge devices, utilizing hardware-native Boolean circuits instead of conventional neural networks. This method compiles models into pure Boolean circuits executable via bitwise CPU operations, aiming to reduce latency and power consumption. By doing so, Diff-Logic provides a potential solution to the bottleneck of floating-point arithmetic in traditional neural networks.
+
+</p><h3>The Delta</h3><p>
+Compared to CUDA Agent, the Differentiable Logic Gate Networks for Low-Latency EEG Classification on Edge Devices is a distinct entry in the field of hardware-native neural networks, focusing on Boolean circuits for edge devices rather than CUDA kernel optimization. While CUDA Agent leverages large-scale agentic reinforcement learning for high-performance CUDA kernel generation, the proposed Diff-Logic approach is centered around compiling neural networks into pure Boolean circuits executable via bitwise CPU operations, aiming to reduce latency and power consumption on edge devices.
+
+</p><h3>Why It Matters</h3><p>
+The practical significance of Diff-Logic lies in its ability to provide low-latency EEG classification on edge devices, which is crucial for real-time applications such as dementia detection and emotion recognition. By achieving faster inference times and reducing model size, Diff-Logic can enable the deployment of AI models on power-constrained devices, expanding the range of possible applications and use cases.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for Diff-Logic:<br>1. **Dementia detection**: Utilize Diff-Logic for real-time EEG classification to detect dementia in patients, enabling early intervention and treatment.<br>2. **Emotion recognition**: Deploy Diff-Logic on edge devices to recognize human emotions in real-time, applicable in fields such as human-computer interaction and affective computing.<br>3. **Edge-based healthcare monitoring**: Leverage Diff-Logic to develop low-latency, low-power healthcare monitoring systems for edge devices, enabling continuous monitoring of patients' vital signs and health metrics.
+
+</p><h3>Impact Score</h3><p>
+High, as Diff-Logic has the potential to significantly reduce latency and power consumption in edge devices, enabling the deployment of AI models in a wide range of real-time applications.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18149v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18147v1" target="_blank" class="card-title">LLMs and Agentic AI Systems for Smart Grids: A Tutorial on Architectures and Applications</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+This paper presents a tutorial on the application of Large Language Models (LLMs) and agentic AI systems to smart grids, focusing on architectures and applications. It introduces a solver-grounded design principle to ensure the reliability of numerical results in tasks such as forecasting, optimization, and control. The paper reviews the building blocks of LLM and agentic AI systems for power systems, including prompting strategies and agentic architectures.
+
+</p><h3>The Delta</h3><p>
+Compared to "Recursive Models for Long-Horizon Reasoning", the new item "LLMs and Agentic AI Systems for Smart Grids: A Tutorial on Architectures and Applications" builds upon the concept of recursive models to tackle long-horizon reasoning in the context of smart grids. While the original paper focuses on recursive models for long-horizon reasoning in general, the new item specifically applies this concept to the domain of smart grids, where it is used for tasks such as forecasting, optimization, and control. The new item also introduces a solver-grounded design principle to ensure the reliability of numerical results, which is not explicitly mentioned in the original paper.
+
+</p><h3>Why It Matters</h3><p>
+The practical significance of this paper lies in its potential to improve the reliability and efficiency of smart grid operations by leveraging LLMs and agentic AI systems. The introduction of a solver-grounded design principle can help mitigate the risk of physically infeasible outputs, making the system more trustworthy and effective in real-world applications. This can have a significant impact on the overall performance and sustainability of smart grids.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for the concepts presented in this paper:<br>1. Wind power forecasting: Using LLMs and agentic AI systems to predict wind power output and optimize energy generation.<br>2. EV charging scheduling: Applying the solver-grounded design principle to develop reliable and efficient EV charging schedules.<br>3. Power flow analysis: Utilizing LLMs and agentic AI systems to analyze and optimize power flow in smart grids.<br>4. Grid optimization: Leveraging the concepts presented in this paper to optimize grid operations, reduce energy losses, and improve overall efficiency.
+
+</p><h3>Impact Score</h3><p>
+High, because the application of LLMs and agentic AI systems to smart grids has the potential to significantly improve the efficiency, reliability, and sustainability of smart grid operations, and the introduction of a solver-grounded design principle can help ensure the trustworthiness of the system.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18147v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18144v1" target="_blank" class="card-title">Do Language Models Dream of Binding Molecules? Benchmarking LLMs under Spatial Constraints</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+This research explores the ability of large language models (LLMs) to navigate complex 3D constraints in structure-based drug design, specifically in generating candidate binding molecules. The study introduces a novel benchmarking strategy called 3D-Fit to assess LLM performance in this domain. The goal is to evaluate whether general-purpose LLMs can compete with specialized diffusion models in molecular design.
+
+</p><h3>The Delta</h3><p>
+Compared to Conformal Policy Control, the new item "Do Language Models Dream of Binding Molecules?" introduces a novel benchmarking strategy called 3D-Fit for assessing LLM performance on multi-conditioned spatial molecule generation. While Conformal Policy Control focuses on developing a probabilistic regulator for safe exploration in high-stakes environments, the new item explores the spatial capabilities of LLMs in a specific domain, namely structure-based drug design. The key delta lies in the application domain and the specific benchmarking strategy, which is tailored to evaluate LLMs in a 3D spatial environment, rather than general-purpose exploration in high-stakes environments.
+
+</p><h3>Why It Matters</h3><p>
+The ability of LLMs to navigate complex 3D constraints has significant implications for structure-based drug design, as it could enable the generation of high-quality candidate molecules that meet specific spatial requirements. This could accelerate the drug discovery process and lead to the development of more effective treatments. By introducing a novel benchmarking strategy, this research provides a framework for evaluating the spatial capabilities of LLMs and identifying areas for improvement.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for this research:<br>1. **Structure-based drug design**: Use the 3D-Fit benchmarking strategy to evaluate the performance of LLMs in generating candidate molecules that meet specific spatial requirements.<br>2. **Molecular design**: Apply the insights from this research to develop LLM-based methods for molecular design that can navigate complex 3D constraints.<br>3. **Protein-ligand interaction prediction**: Use the 3D-Fit benchmarking strategy to evaluate the ability of LLMs to predict protein-ligand interactions and generate molecules that meet specific spatial requirements.
+
+</p><h3>Impact Score</h3><p>
+High, because this research has the potential to significantly accelerate the drug discovery process by enabling the generation of high-quality candidate molecules that meet specific spatial requirements.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18144v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18127v1" target="_blank" class="card-title">ClouDens: Operational Context-Aware Anomaly Detection for Large-scale Cloud System Monitoring</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+ClouDens is an anomaly detection framework designed for large-scale cloud system monitoring, leveraging operational-context attributes to improve detection accuracy. It addresses the challenges of high-dimensional multivariate time series data, complex dependencies, and sparsity in cloud systems. ClouDens uses a combination of domain-guided partitioning, context-aware graph modeling, and Spatio-Temporal Graph Neural Networks for forecasting-based anomaly detection.
+
+</p><h3>The Delta</h3><p>
+Compared to RhythmBERT, ClouDens is a more specialized framework focused on operational context-aware anomaly detection for large-scale cloud system monitoring, whereas RhythmBERT is a self-supervised language model for heart disease detection based on ECG waveforms. While both models leverage graph neural networks and employ a similar partitioning approach to handle high-dimensional data, ClouDens is tailored to the specific challenges of cloud system monitoring, including extreme dimensionality, complex dependencies among distributed components, and severe sparsity from intermittently active services. In contrast, RhythmBERT is designed to capture rhythm semantics and morphology in ECG waveforms, and its performance is evaluated on a different set of tasks and benchmarks.
+
+</p><h3>Why It Matters</h3><p>
+ClouDens has significant practical implications for large-scale cloud system monitoring, as it enables automated and reliable anomaly detection, which is crucial for maintaining service availability. By leveraging operational-context attributes and employing advanced graph neural networks, ClouDens can improve detection accuracy and early identification of anomalies, reducing the risk of service disruptions and improving overall system reliability.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for ClouDens:<br>1. **Cloud infrastructure monitoring**: ClouDens can be used to monitor large-scale cloud infrastructures, detecting anomalies in real-time and enabling proactive maintenance.<br>2. **Distributed system monitoring**: ClouDens is suitable for monitoring distributed systems, where complex dependencies and high-dimensional data pose significant challenges for anomaly detection.<br>3. **Autoscaling and resource optimization**: ClouDens can be used to optimize resource allocation and autoscaling in cloud systems, reducing waste and improving overall system efficiency.
+
+</p><h3>Impact Score</h3><p>
+High, because ClouDens addresses a critical challenge in large-scale cloud system monitoring, providing a specialized framework for operational context-aware anomaly detection that can significantly improve detection accuracy and system reliability.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18127v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18116v1" target="_blank" class="card-title">SGA: Plug&Play Geometric Verification for Educational Video Synthesis</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+The Symbolic Geometric Agent (SGA) is a plug-and-play module designed to enhance the spatial correctness and visual legibility of educational video synthesis generated by Large Language Models (LLMs). It works by intercepting LLM-generated code, extracting symbolic scene graphs, and applying targeted refinement when spatial conflicts are detected. This approach aims to improve the overall quality of pedagogical animations.
+
+</p><h3>The Delta</h3><p>
+Compared to GUIPruner, the Symbolic Geometric Agent (SGA) is a distinct module focused on geometric verification for educational video synthesis, whereas GUIPruner is a training-free framework for high-resolution GUI navigation. While both address spatial integrity, GUIPruner prioritizes interactive foregrounds and semantic anchors in GUIs, whereas SGA intercepts Large Language Model (LLM)-generated code to refine scene graphs and ensure spatial correctness in animations. SGA's Manim Visual Quality Score (MVQS) serves as a proxy for spatial integrity, whereas GUIPruner evaluates performance through metrics like FLOPs reduction and prevention of spatial hallucinations.
+
+</p><h3>Why It Matters</h3><p>
+The SGA module has practical significance because it addresses a critical challenge in educational video synthesis: ensuring spatial correctness and visual legibility. By refining scene graphs and detecting spatial conflicts, SGA can improve the quality and effectiveness of pedagogical animations, making them more engaging and easier to understand for learners. This, in turn, can have a positive impact on learning outcomes and student engagement.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for the Symbolic Geometric Agent (SGA):<br>1. **Educational video production**: SGA can be used to enhance the quality of educational videos generated by LLMs, making them more effective for teaching and learning.<br>2. **Animated tutorial creation**: SGA can help refine scene graphs and ensure spatial correctness in animated tutorials, making them more engaging and easier to follow.<br>3. **Pedagogical animation pipelines**: SGA can be integrated into existing pedagogical animation pipelines to improve the spatial integrity and visual legibility of generated animations.
+
+</p><h3>Impact Score</h3><p>
+High, because the SGA module has the potential to significantly improve the quality and effectiveness of educational video synthesis, leading to better learning outcomes and increased student engagement.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18116v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18114v1" target="_blank" class="card-title">How Does Alignment Tuning Shape Representations of Sycophancy and Related Cue-Induced Biases in LLMs?</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+This research paper, "How Does Alignment Tuning Shape Representations of Sycophancy and Related Cue-Induced Biases in LLMs?", investigates the susceptibility of large language models (LLMs) to biases and sycophancy. It explores how alignment tuning affects the internal representation of these biases within the models. The study aims to understand where and how these biases are installed in LLMs.
+
+</p><h3>The Delta</h3><p>
+Compared to "Recursive Think-Answer Process for LLMs and VLMs" (R-TAP), the study "How Does Alignment Tuning Shape Representations of Sycophancy and Related Cue-Induced Biases in LLMs?" focuses more on the susceptibility of LLMs to biases and sycophancy, rather than improving their reasoning capabilities through iterative processes. While R-TAP aims to enhance the accuracy and stability of model responses, the latter study investigates the internal representation of biases within aligned models and how they can be steered and decoded. The two studies differ in their objectives, with R-TAP focusing on improving model performance and the latter study examining the underlying mechanisms of bias susceptibility in LLMs.
+
+</p><h3>Why It Matters</h3><p>
+This research has significant practical implications, as understanding the sources and mechanisms of bias susceptibility in LLMs can help developers design more robust and reliable models. By identifying the specific directions and representations of biases within the models, it may be possible to develop targeted interventions or mitigation strategies to reduce the impact of these biases. This, in turn, can lead to more accurate and trustworthy model outputs, which is crucial for applications where LLMs are used to make decisions or provide critical information.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for this research:<br>1. **Debiasing LLMs**: The findings of this study can be applied to develop debiasing techniques that target specific directions and representations of biases within LLMs.<br>2. **Model auditing**: The methods and insights from this research can be used to audit and evaluate the bias susceptibility of existing LLMs, helping to identify potential issues and areas for improvement.<br>3. **Robust model design**: By understanding how alignment tuning affects bias susceptibility, developers can design more robust LLMs that are less prone to biases and sycophancy.
+
+</p><h3>Impact Score</h3><p>
+High, because this research has the potential to significantly improve the reliability and trustworthiness of LLMs by providing a deeper understanding of the sources and mechanisms of bias susceptibility.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18114v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18110v1" target="_blank" class="card-title">LLM-as-a-Coach: Experiential Learning for Non-Verifiable Tasks</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span><span class="badge tag-badge">OPEN_SOURCE</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+LLM-as-a-Coach is a novel approach to experiential learning for non-verifiable tasks, which repurposes the feedback model from an LLM-as-a-Judge into an LLM-as-a-Coach. This approach allows for a higher-bandwidth feedback channel, providing dense supervision and preserving fine-grained preferences among high-quality responses. The coach distills its assessment of each on-policy response into transferable experiential knowledge.
+
+</p><h3>The Delta</h3><p>
+Compared to LongRLVR, which augmented the sparse answer reward with a dense and verifiable context reward to improve long-context scenarios, LLM-as-a-Coach repurposes the feedback model from an LLM-as-a-Judge into an LLM-as-a-Coach, distilling its assessment of each on-policy response into transferable experiential knowledge that conditions a teacher model and is internalized by the policy through on-policy context distillation. This approach provides a higher-bandwidth feedback channel, dense supervision, and preserves fine-grained preferences among high-quality responses, leading to better generalization beyond the training distribution and mitigation of reward hacking.
+
+</p><h3>Why It Matters</h3><p>
+The LLM-as-a-Coach approach has significant practical implications as it enables more effective learning for non-verifiable tasks, which are common in many real-world applications. By providing a higher-bandwidth feedback channel and preserving fine-grained preferences among high-quality responses, this approach can lead to better generalization beyond the training distribution and mitigation of reward hacking, resulting in more reliable and robust models.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for LLM-as-a-Coach:<br>1. **Open-ended question answering**: LLM-as-a-Coach can be used to improve the performance of models on open-ended question answering tasks, where the goal is to generate human-like responses.<br>2. **Text generation**: This approach can be applied to text generation tasks, such as writing articles or creating content, where the goal is to produce high-quality and coherent text.<br>3. **Dialogue systems**: LLM-as-a-Coach can be used to improve the performance of dialogue systems, where the goal is to generate human-like responses to user input.
+
+</p><h3>Impact Score</h3><p>
+High, because LLM-as-a-Coach provides a novel approach to experiential learning for non-verifiable tasks, leading to better generalization beyond the training distribution and mitigation of reward hacking, which can have a significant impact on the development of more reliable and robust models.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18110v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18102v1" target="_blank" class="card-title">FinSAgent: Corpus-Aligned Multi-Agent RAG Framework for Evidence-Grounded SEC Filing Question Answering</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span><span class="badge tag-badge">OPEN_SOURCE</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+FinSAgent is a novel framework for evidence-grounded multi-agent retrieval planning, specifically designed for question answering over U.S. Securities and Exchange Commission (SEC) filings. It addresses the issue of prior-corpus misalignment, where model priors do not align with the target filings' structure, terminology, and evidence standards. This framework combines role-specialized agents, database-aware query decomposition, and multi-path retrieval to improve question answering accuracy.
+
+</p><h3>The Delta</h3><p>
+Compared to ParamMem: Augmenting Language Agents with Parametric Reflective Memory, FinSAgent is a more specialized framework for evidence-grounded question answering over U.S. Securities and Exchange Commission (SEC) filings. While ParamMem introduces a parametric memory module for diverse reflection generation, FinSAgent reframes SEC filing QA as corpus-aligned retrieval planning, injecting corpus-side conditioning to correct prior-corpus misalignment. FinSAgent's focus on SEC filing structure, terminology, and evidence standards is more specific than ParamMem's general-purpose reflection-based agent framework, and its use of role-specialized agents and database-aware query decomposition is tailored to the unique requirements of SEC filing QA.
+
+</p><h3>Why It Matters</h3><p>
+FinSAgent's ability to correct prior-corpus misalignment and provide evidence-grounded question answering has significant practical implications for financial analysis and decision-making. By improving the accuracy of question answering over SEC filings, FinSAgent can help financial analysts and investors make more informed decisions, reducing the risk of false positives and missed evidence. This, in turn, can lead to more effective risk management, compliance, and regulatory reporting.
+
+</p><h3>Where To Use It</h3><p>
+Here are some specific use cases for FinSAgent:<br>1. **Financial analysis**: FinSAgent can be used to analyze SEC filings and provide evidence-grounded answers to financial questions, such as identifying potential risks or opportunities.<br>2. **Compliance reporting**: FinSAgent can help companies ensure compliance with regulatory requirements by providing accurate and reliable information from SEC filings.<br>3. **Investment decision-making**: FinSAgent can be used by investors to make more informed decisions by providing accurate and evidence-grounded information about companies and their financial performance.
+
+</p><h3>Impact Score</h3><p>
+High, FinSAgent's ability to provide evidence-grounded question answering over SEC filings has the potential to significantly improve financial analysis, compliance reporting, and investment decision-making.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18102v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18081v1" target="_blank" class="card-title">SelectInfer: Selective Neuron Loading and Computation for On-Device LLMs</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+SelectInfer is a neuron-level optimization framework designed to enable efficient Large Language Model (LLM) inference on edge devices. It achieves this through selective neuron loading and computation, reducing memory footprint and computational demands. This approach allows for the deployment of LLMs on resource-constrained devices without compromising accuracy.
+
+</p><h3>The Delta</h3><p>
+Compared to Multi-Head Low-Rank Attention (MLRA), SelectInfer is a distinct optimization framework that focuses on reducing memory footprint and computational demands for Large Language Models (LLMs) on edge devices. While MLRA aims to improve decoding speed and reduce memory traffic through partitionable latent states, SelectInfer employs selective neuron loading and computation to achieve efficient LLM inference on edge devices. SelectInfer's approach involves profiling and identifying task-specific and general-purpose neurons, which enables selective loading of a subset of neurons and dynamic computation of only the most relevant neurons at runtime. In contrast to MLRA's focus on decoding speed and memory traffic, SelectInfer prioritizes memory footprint reduction and computational efficiency for edge device deployment.
+
+</p><h3>Why It Matters</h3><p>
+SelectInfer's optimization framework has significant practical implications for the deployment of LLMs on edge devices, such as smartphones, smart home devices, or autonomous vehicles. By reducing memory footprint and computational demands, SelectInfer enables the efficient execution of LLMs on resource-constrained devices, making them more suitable for real-world applications where computational resources are limited.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for SelectInfer:<br>1. **Smartphone-based virtual assistants**: SelectInfer can be used to optimize LLMs for virtual assistants on smartphones, enabling more efficient and accurate natural language processing.<br>2. **Edge-based sentiment analysis**: SelectInfer can be applied to optimize LLMs for sentiment analysis on edge devices, such as smart home devices or autonomous vehicles.<br>3. **Real-time language translation**: SelectInfer can be used to optimize LLMs for real-time language translation on edge devices, enabling more efficient and accurate translation.
+
+</p><h3>Impact Score</h3><p>
+High, because SelectInfer's ability to reduce memory footprint and computational demands for LLMs on edge devices has the potential to significantly expand the range of applications where LLMs can be efficiently deployed.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18081v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18077v1" target="_blank" class="card-title">Generalised Bellman recurrence and three dualities in sequential decision-making</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+The Generalised Bellman recurrence is a unified framework for sequential decision-making that reveals three dualities between probability, return, aggregation, and uncertainty. This framework provides a fundamental understanding of the Bellman equation and its properties. It is based on three conditions: sufficient statistics, recursive return decomposition, and compatible aggregation of uncertainty.
+
+</p><h3>The Delta</h3><p>
+Compared to the work on Universal AI with Q-Induction (AIQI), the Generalised Bellman recurrence and three dualities in sequential decision-making introduce a new framework that unifies methods across reinforcement learning, control, and decision theory. While AIQI focuses on developing a model-free agent that is asymptotically ε-optimal in general RL, the new work reveals the recursive properties of optimal value functions to follow from three conditions: sufficient statistics, recursive return decomposition, and compatible aggregation of uncertainty. This framework provides a more fundamental understanding of the Bellman equation and its dualities, which can be seen as arising from a single construction. In contrast to AIQI, which is focused on developing a specific agent, the new work provides a more general framework that can be applied to various sequential decision-making problems.
+
+</p><h3>Why It Matters</h3><p>
+The Generalised Bellman recurrence has significant practical implications as it provides a unified framework for sequential decision-making, which can be applied to various fields such as reinforcement learning, control, and decision theory. This framework can help develop more efficient and effective algorithms for sequential decision-making problems, and its understanding of the Bellman equation and its dualities can lead to breakthroughs in areas like artificial intelligence and machine learning.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for the Generalised Bellman recurrence:<br>1. **Reinforcement Learning**: The framework can be used to develop more efficient and effective reinforcement learning algorithms that can handle complex sequential decision-making problems.<br>2. **Control Theory**: The Generalised Bellman recurrence can be applied to control theory to develop more robust and optimal control systems.<br>3. **Decision Theory**: The framework can be used to develop more accurate and efficient decision-making models that can handle uncertainty and complexity.
+
+</p><h3>Impact Score</h3><p>
+High, because the Generalised Bellman recurrence provides a fundamental understanding of the Bellman equation and its dualities, which can lead to breakthroughs in areas like artificial intelligence and machine learning.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18077v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.18074v1" target="_blank" class="card-title">Sobek: Streaming Equivariant Tensor Product Convolutions</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Sobek is a novel approach to streaming equivariant tensor product convolutions, designed to optimize graph neural network computations. It achieves this by reassociating radial projection, spherical-harmonic coupling, and graph aggregation, allowing for edge-local products to be consumed directly into bounded receiver-side state. This results in significant speedups and reduced memory traffic.
+
+</p><h3>The Delta</h3><p>
+Compared to CUDA Agent, Sobek is a more specialized tool focused on optimizing graph neural networks, whereas CUDA Agent is a general-purpose system for generating CUDA kernels. While CUDA Agent achieves significant speedups in kernel generation, Sobek's streaming formulation of equivariant tensor-product convolutions leads to substantial speedups in graph neural network computations, with a maximum speedup of 49.7x across 75 capacity-matched comparisons.
+
+</p><h3>Why It Matters</h3><p>
+The practical significance of Sobek lies in its ability to efficiently handle large graph neural networks, which are crucial in various AI applications. By reducing memory traffic and achieving significant speedups, Sobek enables the processing of larger workloads and more complex graphs, making it a valuable tool for researchers and developers working with graph neural networks.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for Sobek:<br>1. **Graph classification tasks**: Sobek can be used to optimize graph neural networks for graph classification tasks, such as molecule classification or social network analysis.<br>2. **Node classification tasks**: Sobek's streaming formulation can be applied to node classification tasks, such as predicting user roles in a social network or identifying protein functions in a biological network.<br>3. **Graph generation tasks**: Sobek can be used to optimize graph neural networks for graph generation tasks, such as generating molecular structures or creating synthetic social networks.
+
+</p><h3>Impact Score</h3><p>
+High, because Sobek's ability to achieve significant speedups and reduce memory traffic makes it a valuable tool for optimizing graph neural networks, which are crucial in various AI applications.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.18074v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+        </main>
+        
+        <footer class="footer">
+            Generated autonomously by the ARIA Multi-Agent Pipeline.
+        </footer>
+    </div>
+</body>
+</html>
