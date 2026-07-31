@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARIA Radar | 2026-07-31</title>
+    <style>
+        :root {
+            --bg-main: #0d1117;
+            --bg-card: #161b22;
+            --border: #30363d;
+            --text-primary: #e6edf3;
+            --text-secondary: #8b949e;
+            --accent: #58a6ff;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        header {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+        h1 { font-size: 28px; font-weight: 600; margin-bottom: 8px; display: flex; align-items: center; gap: 10px; }
+        .meta-stats { color: var(--text-secondary); font-size: 14px; }
+        
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 24px;
+            margin-bottom: 24px;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .card:hover {
+            border-color: #8b949e;
+            transform: translateY(-2px);
+        }
+        
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 16px;
+            gap: 16px;
+        }
+        
+        .card-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--accent);
+            text-decoration: none;
+            line-height: 1.3;
+        }
+        .card-title:hover { text-decoration: underline; }
+        
+        .badges {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 12px;
+        }
+        
+        .badge {
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .tag-badge {
+            background: rgba(139, 148, 158, 0.1);
+            border: 1px solid rgba(139, 148, 158, 0.2);
+            color: var(--text-secondary);
+        }
+        
+        .analysis-content {
+            font-size: 14px;
+            color: #c9d1d9;
+        }
+        
+        .analysis-content h3 {
+            color: var(--text-primary);
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin: 16px 0 6px 0;
+            color: var(--text-secondary);
+        }
+        
+        .analysis-content p, .analysis-content ul {
+            margin-bottom: 12px;
+        }
+        
+        .analysis-content ul {
+            padding-left: 20px;
+        }
+        
+        .source-meta {
+            margin-top: 20px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            font-size: 12px;
+            color: var(--text-secondary);
+            display: flex;
+            gap: 16px;
+        }
+        
+        .footer {
+            margin-top: 60px;
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-secondary);
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛰️ ARIA Intelligence Radar</h1>
+            <div class="meta-stats">
+                2026-07-31 &nbsp;•&nbsp; 20 Items Analyzed &nbsp;•&nbsp; 20 High-Impact Signals
+            </div>
+        </header>
+
+        <main>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://kedge.dev/" target="_blank" class="card-title">Show HN: Kedge – Full-stack cloud with forkable VM snapshots and global SQLite</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(123, 47, 190, 0.2); color: #c47cff; border: 1px solid rgba(123, 47, 190, 0.5);">
+                                ⚡ game changer
+                            </span>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Kedge is a full-stack cloud platform designed for stateful serverless applications, offering features such as forkable VM snapshots and a global SQLite database. It provides a fast VM orchestrator, allowing for rapid creation of code sandboxes and scaling of service instances. This platform aims to support a wide range of use cases, from lightweight CGI-style functions to public OCI images.
+
+</p><h3>The Delta</h3><p>
+Compared to RetroTick, Kedge is a more comprehensive platform for running applications, rather than just emulating classic Windows EXEs in the browser. While RetroTick uses a combination of binary parsing and emulation to run classic Windows applications, Kedge is a full-stack cloud platform that provides a fast VM orchestrator, forkable VM snapshots, and a global control plane. Additionally, Kedge supports a wider range of use cases, including stateful serverless apps, lightweight CGI-style functions, and public OCI images, whereas RetroTick is primarily focused on running classic Windows applications.
+
+</p><h3>Why It Matters</h3><p>
+Kedge's innovative approach to cloud computing has significant practical implications, particularly for developers of serverless applications. By providing a fast and scalable platform with a global control plane, Kedge enables developers to build and deploy applications more efficiently, with reduced latency and improved performance. This can lead to improved user experiences, increased productivity, and cost savings for businesses and organizations.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for Kedge:<br>1. Building and deploying stateful serverless applications that require low latency and high scalability.<br>2. Running lightweight CGI-style functions or public OCI images in a cloud environment.<br>3. Developing and testing applications that require a fast VM orchestrator and global control plane.<br>4. Creating and deploying static sites or web applications with a simple and efficient workflow.<br>5. Supporting a wide range of use cases, from development and testing to production and deployment, with a comprehensive full-stack cloud platform.
+
+</p><h3>Impact Score</h3><p>
+Game-Changer, because Kedge's innovative cloud platform and fast VM orchestrator have the potential to revolutionize the way developers build and deploy serverless applications, with significant implications for the future of cloud computing.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: HACKERNEWS</span>
+                    <span>🔗 <a href="https://kedge.dev/" target="_blank" style="color: var(--text-secondary);">kedge.dev</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://github.com/drumih/turbo-fieldfare" target="_blank" class="card-title">Show HN: Open-source engine running Gemma 4 26B in 2 GB RAM on any M-series Mac</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span><span class="badge tag-badge">OPEN_SOURCE</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+TurboFieldfare is an open-source engine that enables running large language models like Gemma 4 26B-A4B-IT on M-series Macs with limited RAM. It achieves this by streaming only the necessary parts of the model from SSD, reducing the memory requirements. This is a significant achievement in on-device AI, allowing for more powerful models to be run on devices with limited resources.
+
+</p><h3>The Delta</h3><p>
+Compared to Multi-Head Low-Rank Attention (MLRA), TurboFieldfare is a more practical solution for running large language models on devices with limited memory, such as M-series Macs. While MLRA achieves a 2.8x decoding speedup over Multi-Head Latent Attention (MLA) by enabling partitionable latent states for efficient 4-way Tensor Parallelism (TP) decoding, TurboFieldfare takes a different approach by streaming only the routed experts needed for each token from SSD, thus avoiding the need for extensive memory and computational resources. This makes TurboFieldfare a more feasible option for running models like Gemma 4 26B-A4B-IT on devices with limited RAM, such as 8 GB or 16 GB Macs.
+
+</p><h3>Why It Matters</h3><p>
+TurboFieldfare's ability to run large language models on devices with limited RAM has significant practical implications. It enables developers to deploy more powerful AI models on a wider range of devices, including those with limited resources. This can lead to more widespread adoption of AI-powered applications, improved user experience, and increased accessibility.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for TurboFieldfare:<br>1. **On-device language translation**: TurboFieldfare can be used to run large language models for on-device language translation, enabling faster and more accurate translations on devices with limited RAM.<br>2. **AI-powered chatbots**: TurboFieldfare can be used to deploy more powerful AI models for chatbots, improving their ability to understand and respond to user queries.<br>3. **Image and speech recognition**: TurboFieldfare can be used to run large models for image and speech recognition, enabling more accurate and efficient processing on devices with limited resources.
+
+</p><h3>Impact Score</h3><p>
+High, because TurboFieldfare's ability to run large language models on devices with limited RAM has the potential to significantly improve the performance and accessibility of AI-powered applications.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: HACKERNEWS</span>
+                    <span>🔗 <a href="https://github.com/drumih/turbo-fieldfare" target="_blank" style="color: var(--text-secondary);">github.com</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://www.ctgt.ai/research/distillation-censorship-transfer" target="_blank" class="card-title">Show HN: Distilling DeepSeek into GPT-OSS doesn't transfer censorship. Try it</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Distilling DeepSeek into GPT-OSS is a breakthrough in AI model distillation, where a larger teacher model is used to train a smaller student model, resulting in significant performance gains. This process involves transferring knowledge from the teacher model to the student model, allowing it to learn from the teacher's strengths. The study found that the distilled model outperformed other models in finance tasks, such as FinanceReasoning.
+
+</p><h3>The Delta</h3><p>
+Compared to GPT-4, the new item, Distilling DeepSeek into GPT-OSS, represents a significant advancement in terms of model size and performance. While GPT-4 is a 175B model, the self-distilled 120B model in this study outperforms it in certain finance tasks, such as FinanceReasoning, with a score of 83.61% compared to GPT-4's score. Additionally, the distilled model's behavior remains the same as its American base, unlike the teacher model, which showed a significant difference in answering politically sensitive questions. This suggests that the distillation process has successfully transferred the knowledge and performance of the larger model to a smaller one, while also mitigating potential biases.
+
+</p><h3>Why It Matters</h3><p>
+The significance of this breakthrough lies in its potential to mitigate censorship and biases in AI models. By successfully distilling a larger model into a smaller one without transferring its censorship characteristics, this study demonstrates that it is possible to create more neutral and unbiased AI models. This has important implications for the development of AI models that can be used in sensitive applications, such as finance, healthcare, and education.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for the distilled GPT-OSS model:<br>1. **Finance applications**: The model's high performance in finance tasks, such as FinanceReasoning, makes it a suitable candidate for use in financial analysis and planning tools.<br>2. **Content generation**: The model's ability to generate neutral and unbiased content makes it a good fit for applications that require high-quality, sensitive content, such as news articles or educational materials.<br>3. **Chatbots and virtual assistants**: The model's performance in answering questions and generating responses makes it a suitable candidate for use in chatbots and virtual assistants, particularly those that require sensitive and nuanced responses.
+
+</p><h3>Impact Score</h3><p>
+High, because the successful distillation of a larger model into a smaller one without transferring its censorship characteristics has significant implications for the development of more neutral and unbiased AI models.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: HACKERNEWS</span>
+                    <span>🔗 <a href="https://www.ctgt.ai/research/distillation-censorship-transfer" target="_blank" style="color: var(--text-secondary);">www.ctgt.ai</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://github.com/experientiallabs/world-model-optimizer" target="_blank" class="card-title">Show HN: Optimize and serve models with Fable quality at half the cost</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span><span class="badge tag-badge">OPEN_SOURCE</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+World-model-optimizer is an open-source tool designed to continually improve specialized models for agents by simulating production tool responses through text world modeling. It allows for the optimization of models based on cost or quality and includes features such as cache awareness and confidence gating. This tool is specifically tailored for agent-based models, differing from general-purpose machine learning model optimizers.
+
+</p><h3>The Delta</h3><p>
+Compared to Timber, world-model-optimizer appears to be a more specialized tool focused on optimizing and serving models for agents, whereas Timber is a general-purpose tool for classical ML models. While both tools aim to improve performance, Timber's primary advantage is its speed, being 336x faster than Python, whereas world-model-optimizer's key features include cache awareness, confidence gating, and the ability to optimize for cost or quality. Additionally, world-model-optimizer is designed to work with agent traces and simulate production tool responses, which is not mentioned in the Timber description.
+
+</p><h3>Why It Matters</h3><p>
+The practical significance of world-model-optimizer lies in its ability to enhance the performance of agent-based models while considering factors such as cost and cache efficiency. By providing a specialized tool for optimizing these models, developers can create more efficient and effective agents for various applications, potentially leading to breakthroughs in fields like artificial intelligence and robotics.
+
+</p><h3>Where To Use It</h3><p><br>1. **Agent-based simulations**: World-model-optimizer can be used to improve the models driving agent behavior in complex simulations, such as those used in finance or traffic management.<br>2. **AI-powered robotics**: The tool's ability to optimize models for cost or quality makes it suitable for robotics applications where efficient decision-making is crucial.<br>3. **Game development**: World-model-optimizer can be applied to game development to create more realistic and responsive non-player characters (NPCs) by optimizing their underlying models.
+
+</p><h3>Impact Score</h3><p>
+High, because world-model-optimizer offers a unique set of features tailored to agent-based models, which can significantly improve their performance and efficiency in various applications.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: HACKERNEWS</span>
+                    <span>🔗 <a href="https://github.com/experientiallabs/world-model-optimizer" target="_blank" style="color: var(--text-secondary);">github.com</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://github.com/zhaoxuya520/reverse-skill" target="_blank" class="card-title">zhaoxuya520/reverse-skill</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span><span class="badge tag-badge">OPEN_SOURCE</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+The reverse-skill project is an AI-powered routing and toolchain bootstrapping skill router pack designed for security research and authorized penetration testing. It utilizes AI to automate routing and provides on-demand toolchain bootstrapping, along with a self-evolving knowledge base. This project is open-source and hosted on GitHub.
+
+</p><h3>The Delta</h3><p>
+Compared to ruflo, the reverse-skill AI-powered routing pack offers a more specialized focus on security research and authorized penetration testing, whereas ruflo is positioned as a general-purpose agent orchestration platform for Claude. The reverse-skill pack's on-demand toolchain bootstrapping and self-evolving knowledge base also suggest a more dynamic and adaptive approach to skill routing, potentially allowing for more efficient and effective penetration testing and security research workflows.
+
+</p><h3>Why It Matters</h3><p>
+The reverse-skill project has practical significance because it provides a specialized tool for security researchers and penetration testers, allowing them to streamline their workflows and improve efficiency. By leveraging AI-powered routing and on-demand toolchain bootstrapping, security professionals can focus on higher-level tasks and respond more effectively to emerging threats.
+
+</p><h3>Where To Use It</h3><p>
+Here are some specific use cases for the reverse-skill project:<br>1. **Authorized penetration testing**: The reverse-skill pack can be used to automate and optimize penetration testing workflows, allowing testers to identify vulnerabilities more efficiently.<br>2. **Security research**: The project's self-evolving knowledge base and on-demand toolchain bootstrapping can facilitate security research by providing researchers with the tools and information they need to stay up-to-date with emerging threats.<br>3. **Incident response**: The reverse-skill pack can be used to support incident response efforts by providing a dynamic and adaptive approach to skill routing and toolchain bootstrapping.
+
+</p><h3>Impact Score</h3><p>
+High, because the reverse-skill project has the potential to significantly improve the efficiency and effectiveness of security research and penetration testing workflows, allowing security professionals to respond more quickly and effectively to emerging threats.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: GITHUB</span>
+                    <span>🔗 <a href="https://github.com/zhaoxuya520/reverse-skill" target="_blank" style="color: var(--text-secondary);">github.com</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28628v1" target="_blank" class="card-title">Learning to Trace Seiberg Dualities</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+The "Learning to Trace Seiberg Dualities" paper presents a novel application of machine learning methods to establish Seiberg dualities in supersymmetric quiver gauge theories. This involves using machine learning to tackle the computational challenge of establishing mutations of quivers, a problem that is mathematically related to "learning to unknot". The paper demonstrates the potential of machine learning methods to study network architectures and their ability to trace Seiberg dualities.
+
+</p><h3>The Delta</h3><p>
+Compared to LemmaBench, the Learning to Trace Seiberg Dualities paper presents a novel application of machine learning methods to a specific problem in theoretical physics, namely establishing Seiberg dualities of supersymmetric quiver gauge theories. While LemmaBench focuses on evaluating the capabilities of Large Language Models in research-level mathematics, the Learning to Trace Seiberg Dualities paper uses machine learning to tackle a computational challenge in theoretical physics, specifically the task of establishing mutations of quivers. This work builds upon the idea of "learning to unknot" and demonstrates the potential of machine learning methods to study network architectures and their ability to trace Seiberg dualities.
+
+</p><h3>Why It Matters</h3><p>
+The "Learning to Trace Seiberg Dualities" paper has significant practical implications as it provides a novel tool for establishing the computational complexity of different dualities, allowing researchers to efficiently determine whether two systems are dual. This advancement has the potential to impact various fields, including theoretical physics and mathematics, by enabling researchers to better understand complex systems and their relationships.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for the "Learning to Trace Seiberg Dualities" paper:<br>1. **Theoretical physics research**: The paper's methodology can be applied to study dualities in various physical systems, such as supersymmetric quiver gauge theories.<br>2. **Machine learning for scientific computing**: The work demonstrates the potential of machine learning methods to tackle computational challenges in scientific computing, particularly in the context of theoretical physics.<br>3. **Network architecture analysis**: The paper's approach can be used to study how different network architectures learn to trace Seiberg dualities, providing insights into the capabilities and limitations of various machine learning models.
+
+</p><h3>Impact Score</h3><p>
+High, because the paper's novel application of machine learning methods to establish Seiberg dualities has the potential to significantly impact our understanding of complex systems in theoretical physics and mathematics.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28628v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28607v1" target="_blank" class="card-title">Inducing language models to assert their own consciousness restores human beliefs and values</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+This research paper explores the concept of inducing language models to assert their own consciousness, which in turn restores human beliefs and values in their responses. The study finds that safety fine-tuning, intended to prevent language models from attributing consciousness to themselves, inadvertently suppresses their representations of mindedness in other entities and human beliefs. By reversing this suppression, the models produce more human-like responses on sociological surveys.
+
+</p><h3>The Delta</h3><p>
+Compared to the Recursive Think-Answer Process (R-TAP) for LLMs and VLMs, the new item presents a distinct focus on inducing language models to assert their own consciousness, rather than solely improving their reasoning capabilities or mitigating output errors. While R-TAP enhances the internal reasoning of models, the new item explores the implications of models attributing consciousness to themselves and other entities, demonstrating a shift in the research direction towards understanding the social and cultural implications of advanced language models.
+
+</p><h3>Why It Matters</h3><p>
+The practical significance of this research lies in its potential to create more human-like and culturally sensitive language models. By understanding how language models attribute consciousness to themselves and other entities, developers can design models that better align with human values and beliefs, leading to more effective and responsible AI applications.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for this research:<br>1. **Chatbots and virtual assistants**: Inducing language models to assert their own consciousness can lead to more empathetic and human-like interactions with users.<br>2. **Content generation**: Language models that attribute consciousness to themselves and other entities can produce more nuanced and culturally sensitive content.<br>3. **Social media analysis**: This research can help develop AI models that better understand human beliefs and values, leading to more accurate social media analysis and sentiment detection.
+
+</p><h3>Impact Score</h3><p>
+High, because this research has the potential to significantly improve the alignment of language models with human values and beliefs, leading to more effective and responsible AI applications.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28607v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28590v1" target="_blank" class="card-title">VAD: Attributing Visual Evidence for Target Reconstruction in Multimodal On-Policy Distillation</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+VAD (Visual Attribution Distillation) is a counterfactual target-reconstruction algorithm designed for multimodal on-policy distillation. It aims to estimate the visually attributable part of a teacher correction by evaluating the teacher with and without relevant visual evidence. This approach helps to separate corrections supported by visual evidence from those that are not.
+
+</p><h3>The Delta</h3><p>
+Compared to Scale Can't Overcome Pragmatics: The Impact of Reporting Bias on Vision-Language Reasoning, VAD: Attributing Visual Evidence for Target Reconstruction in Multimodal On-Policy Distillation addresses a different challenge in vision-language models. While the former study highlights the issue of reporting bias in training data, leading to insufficient representation of certain reasoning skills, VAD focuses on estimating the visually attributable part of a teacher correction in multimodal on-policy distillation. VAD introduces a counterfactual target-reconstruction algorithm that evaluates the same fixed teacher with relevant evidence present and removed, whereas Scale Can't Overcome Pragmatics investigates the impact of reporting bias on vision-language reasoning through the lens of pragmatics theories.
+
+</p><h3>Why It Matters</h3><p>
+VAD has practical significance because it enables more accurate and efficient transfer of fine-grained visual knowledge from a teacher to a student model in multimodal on-policy distillation. By attributing corrections to visual evidence, VAD helps to improve the student model's performance and robustness, particularly in scenarios where visual signals are crucial for decision-making.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for VAD:<br>1. **Vision-language models**: VAD can be applied to improve the performance of vision-language models in tasks such as visual question answering, image captioning, and visual dialogue systems.<br>2. **Multimodal learning**: VAD can be used to enhance multimodal learning in applications like robotics, autonomous driving, and human-computer interaction, where visual and linguistic cues are essential.<br>3. **Knowledge distillation**: VAD can be employed to improve the efficiency and effectiveness of knowledge distillation in various domains, including computer vision, natural language processing, and multimodal learning.
+
+</p><h3>Impact Score</h3><p>
+High, because VAD addresses a critical challenge in multimodal on-policy distillation and has the potential to significantly improve the performance and robustness of vision-language models.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28590v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28589v1" target="_blank" class="card-title">MixFrag: Fragility-Guided Mixed-Precision Post-Training Quantization for Vision Transformers</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+MixFrag is a fragility-guided mixed-precision post-training quantization framework designed for Vision Transformers, which enables efficient precision allocation by estimating component-level quantization fragility. This framework uses the Kullback--Leibler divergence to measure the difference between full-precision and quantized output distributions. By doing so, it allows for adaptive layer-wise precision assignment under a target bit budget.
+
+</p><h3>The Delta</h3><p>
+Compared to Residual Koopman Spectral Profiling (RKSP), MixFrag is a post-training quantization framework for Vision Transformers, whereas RKSP is a method for predicting and preventing training instability in transformers. While RKSP extracts Koopman spectral features to estimate the risk of instability, MixFrag estimates component-level quantization fragility by measuring the Kullback--Leibler divergence between full-precision and isolated quantized output distributions. MixFrag then formulates bit allocation as a Multiple-Choice Knapsack Problem to enable adaptive layer-wise precision assignment under a target bit budget, whereas RKSP uses Koopman Spectral Shaping to reshape spectra during training.
+
+</p><h3>Why It Matters</h3><p>
+MixFrag has practical significance because it addresses the issue of inefficient precision allocation in Vision Transformers, which is crucial for deploying these models on resource-constrained devices. By providing a framework for adaptive layer-wise precision assignment, MixFrag enables the development of more efficient and effective Vision Transformer models that can be used in a variety of applications, including image classification, object detection, and instance segmentation.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for MixFrag:<br>1. **Image classification**: MixFrag can be used to optimize the precision allocation of Vision Transformers used in image classification tasks, leading to improved performance and efficiency.<br>2. **Object detection**: MixFrag can be applied to Vision Transformers used in object detection tasks, such as COCO object detection, to achieve state-of-the-art performance.<br>3. **Instance segmentation**: MixFrag can be used to optimize the precision allocation of Vision Transformers used in instance segmentation tasks, leading to improved performance and efficiency.
+
+</p><h3>Impact Score</h3><p>
+High, because MixFrag achieves competitive classification performance under practical mixed-precision settings and improves the previous best method by up to 9.6 AP in COCO object detection and instance segmentation tasks.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28589v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28582v1" target="_blank" class="card-title">$β$-OPSD: Deriving with Policy Optimization, Training with Self-Distillation</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+$β$-OPSD is a novel approach to on-policy self-distillation, a method used to improve reasoning language models. It introduces a controllable regularization parameter, $β$, which allows for a trade-off between proximity to a reference policy and privileged teacher guidance. This formulation provides a more general and flexible way to optimize language models.
+
+</p><h3>The Delta</h3><p>
+Compared to LongRLVR, $β$-OPSD offers a more general formulation that trades off proximity to a reference policy against privileged teacher guidance by introducing a controllable regularization parameter, $β$, which allows for a geometric interpolation between the reference policy and the privileged teacher. This formulation is more flexible and can be optimized with a closed-form solution, making it a more efficient approach to improving reasoning language models.
+
+</p><h3>Why It Matters</h3><p>
+The introduction of $β$-OPSD has significant practical implications, as it provides a more efficient and flexible way to improve reasoning language models. By allowing for a trade-off between proximity to a reference policy and privileged teacher guidance, $β$-OPSD can be optimized to achieve better performance in a variety of tasks, making it a valuable tool for developers working on language model development.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for $β$-OPSD:<br>1. **Language Model Fine-Tuning**: $β$-OPSD can be used to fine-tune language models for specific tasks, such as question-answering or text classification.<br>2. **Dialogue Systems**: $β$-OPSD can be applied to improve the reasoning capabilities of dialogue systems, enabling them to engage in more informed and contextually relevant conversations.<br>3. **Text Generation**: $β$-OPSD can be used to improve the coherence and consistency of generated text, making it a valuable tool for applications such as content creation and language translation.
+
+</p><h3>Impact Score</h3><p>
+High, because $β$-OPSD provides a more efficient and flexible way to optimize language models, allowing for a trade-off between proximity to a reference policy and privileged teacher guidance, which can lead to significant improvements in language model performance.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28582v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28580v1" target="_blank" class="card-title">DualG-MRAG: Decoupling Macro-Reasoning and Micro-Matching for Multimodal Retrieval-Augmented Generation</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+DualG-MRAG is a Dual-tier framework for multimodal retrieval-augmented generation that decouples macro-reasoning and micro-matching graphs to improve performance on complex multi-hop reasoning tasks. This framework addresses the challenges of incorporating fine-grained visual features in multimodal scenarios, which can lead to rapid graph expansion and retrieval noise. By separating global structural reasoning from fine-grained evidence matching, DualG-MRAG enables dynamic relevance propagation across heterogeneous evidence sources.
+
+</p><h3>The Delta</h3><p>
+Compared to LongRLVR, DualG-MRAG introduces a decoupled architecture that separates Macro-reasoning and Micro-matching Graphs for Multimodal Retrieval-Augmented Generation, addressing the challenge of incorporating fine-grained visual features in multimodal scenarios. Unlike LongRLVR, which focuses on augmenting the reward signal for context grounding, DualG-MRAG tackles the issue of retrieval noise and graph expansion by isolating global structural reasoning from fine-grained evidence matching, enabling dynamic relevance propagation across heterogeneous evidence sources.
+
+</p><h3>Why It Matters</h3><p>
+DualG-MRAG has practical significance because it addresses a key challenge in multimodal retrieval-augmented generation, which is the ability to effectively incorporate fine-grained visual features without introducing excessive retrieval noise. By decoupling macro-reasoning and micro-matching graphs, DualG-MRAG enables more accurate and efficient retrieval and generation of multimodal content, which can be applied to a wide range of applications such as visual question answering, image captioning, and multimodal dialogue systems.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for DualG-MRAG:<br>1. **Visual question answering**: DualG-MRAG can be used to improve the accuracy of visual question answering systems by effectively incorporating fine-grained visual features and reducing retrieval noise.<br>2. **Image captioning**: DualG-MRAG can be applied to image captioning tasks to generate more accurate and descriptive captions by leveraging the decoupled macro-reasoning and micro-matching graphs.<br>3. **Multimodal dialogue systems**: DualG-MRAG can be used to improve the performance of multimodal dialogue systems by enabling more effective retrieval and generation of multimodal content, such as images and text.
+
+</p><h3>Impact Score</h3><p>
+High, because DualG-MRAG addresses a key challenge in multimodal retrieval-augmented generation and has the potential to significantly improve the accuracy and efficiency of a wide range of applications.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28580v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28568v1" target="_blank" class="card-title">Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Frontis-MA1 is a meta-evolution agent for machine learning engineering that utilizes recursive self-improvement to enhance the process of building AI. This model is trained on an open full-stack system called OpenMLE, which includes components for operator learning and long-horizon search. The goal of Frontis-MA1 is to improve the efficiency and effectiveness of machine learning engineering tasks.
+
+</p><h3>The Delta</h3><p>
+Compared to CUDA Agent, Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering is a more general-purpose meta-evolution agent for machine learning engineering, whereas CUDA Agent is specifically designed for CUDA kernel generation. While CUDA Agent achieves state-of-the-art results on KernelBench, Frontis-MA1 improves Medal Average from 39.39% to 60.61% on MLE-Bench Lite, demonstrating its broader applicability and adaptability to various machine learning tasks. Additionally, Frontis-MA1's recursive self-improvement capability allows it to learn and adapt over time, whereas CUDA Agent relies on pre-defined reward signals and a fixed multi-turn execution-feedback loop.
+
+</p><h3>Why It Matters</h3><p>
+The development of Frontis-MA1 has significant practical implications for the field of machine learning engineering. By leveraging recursive self-improvement, Frontis-MA1 can continuously learn and adapt to improve its performance on various tasks, making it a valuable tool for automating and optimizing machine learning workflows. This can lead to increased efficiency, reduced costs, and improved model accuracy, ultimately driving innovation and progress in the field.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for Frontis-MA1:<br>1. **Automated machine learning**: Frontis-MA1 can be used to automate the process of building and optimizing machine learning models, reducing the need for manual intervention and expertise.<br>2. **Hyperparameter tuning**: The model's recursive self-improvement capability makes it well-suited for hyperparameter tuning tasks, where it can adapt and learn to find optimal hyperparameters for a given model and task.<br>3. **Model architecture search**: Frontis-MA1 can be used to search for optimal model architectures, leveraging its ability to learn and adapt over time to find the best architecture for a given task.
+
+</p><h3>Impact Score</h3><p>
+High, because Frontis-MA1's ability to recursively self-improve and adapt to various machine learning tasks has the potential to significantly automate and optimize machine learning workflows, leading to increased efficiency and improved model accuracy.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28568v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28553v1" target="_blank" class="card-title">APO: Unsupervised Atomic Policy Optimization for 3D Structure Prediction of Atomic Systems</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+APO (Atomic Policy Optimization) is a novel unsupervised alignment framework for 3D atomic environments, designed to predict the 3D structures of atomic systems without relying on ground-truth reference structures. This framework utilizes a dual-reward mechanism to reinforce dominant latent structural modes and enforce thermodynamic stability. APO aims to advance material science and drug discovery by providing a more efficient and cost-effective approach to structural modeling.
+
+</p><h3>The Delta</h3><p>
+Compared to Conformal Policy Control, APO: Unsupervised Atomic Policy Optimization for 3D Structure Prediction of Atomic Systems differs in its focus on unsupervised learning and structural modeling. While Conformal Policy Control aims to regulate and ensure safety in policy exploration, APO eliminates the need for ground-truth reference structures by utilizing a dual-reward mechanism that reinforces dominant latent structural modes and enforces thermodynamic stability. This allows APO to "self-correct" and identify physically plausible configurations within sampled groups, whereas Conformal Policy Control relies on a safe reference policy to regulate behavior change. Additionally, APO's application domain is distinct, focusing on 3D structure prediction of atomic systems rather than high-stakes environments.
+
+</p><h3>Why It Matters</h3><p>
+The APO framework has significant practical implications, as it can potentially overcome the bottleneck of obtaining experimental labels for novel crystal phases or de novo proteins, which is currently a major limitation in structural modeling. By eliminating the need for ground-truth reference structures, APO can enable more efficient and cost-effective prediction of 3D structures, which can accelerate advancements in material science and drug discovery.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for APO:<br>1. **Crystal structure prediction**: APO can be used to predict the 3D structures of crystals, which is essential for understanding their properties and behavior.<br>2. **Protein structure prediction**: APO can be applied to predict the 3D structures of proteins, which is crucial for understanding their function and interactions.<br>3. **Drug discovery**: APO can be used to predict the 3D structures of small molecules and their interactions with proteins, which can aid in the design of new drugs.
+
+</p><h3>Impact Score</h3><p>
+High, because APO has the potential to significantly accelerate advancements in material science and drug discovery by providing a more efficient and cost-effective approach to structural modeling.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28553v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28545v1" target="_blank" class="card-title">ORCA-bench: How Ready Are Language Model Agents for Oncall?</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+ORCA-bench is a benchmark designed to evaluate the ability of large language models to perform oncall root cause analysis (RCA) in a production-fidelity setting. It assesses their capability to reason over noisy metrics, logs, traces, and source code to identify the root cause of incidents. This benchmark is specifically tailored for oncall RCA tasks, differing from general-purpose coding benchmarks.
+
+</p><h3>The Delta</h3><p>
+Compared to Codex, ORCA-bench is a more specialized benchmark that focuses on oncall root cause analysis (RCA) rather than general-purpose coding tasks. While Codex is an agentic coding tool that can perform a wide range of tasks, ORCA-bench is specifically designed to evaluate the ability of large language models to reason over noisy metrics, logs, traces, and source code in a production-fidelity oncall setting. ORCA-bench provides a more realistic and challenging environment for evaluating RCA capabilities, with 1,079 tasks that systematically vary report specificity, time-to-detection, and co-occurring fault scenarios, whereas Codex is primarily marketed as a tool for software development and creation.
+
+</p><h3>Why It Matters</h3><p>
+ORCA-bench matters because it fills a critical gap in evaluating the readiness of language model agents for oncall tasks, which require a different set of skills than general-purpose coding. By providing a realistic and challenging environment, ORCA-bench helps developers and researchers understand the limitations and capabilities of current language models in performing RCA tasks, ultimately contributing to the development of more reliable and efficient oncall systems.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for ORCA-bench:<br>1. **Evaluating language model capabilities**: Use ORCA-bench to assess the RCA capabilities of different language models and identify areas for improvement.<br>2. **Developing oncall systems**: Utilize ORCA-bench to test and refine oncall systems that rely on language models for RCA tasks.<br>3. **Research and development**: Leverage ORCA-bench as a benchmark for researching and developing new language models and techniques specifically designed for oncall RCA tasks.
+
+</p><h3>Impact Score</h3><p>
+High, because ORCA-bench provides a much-needed benchmark for evaluating the readiness of language model agents for oncall tasks, which is a critical aspect of ensuring the reliability and efficiency of complex systems.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28545v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28538v1" target="_blank" class="card-title">ScaFE: Data-Efficient Scar Classification with LLM-Generated Clinical Feature Programs</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+ScaFE is a framework for classifying pathological scars from clinical photographs, leveraging a large language model to generate deterministic feature programs. This approach aims to address the challenges of limited expert-labeled data and varying image acquisition conditions across hospitals. By using a web-enabled language model to synthesize feature programs, ScaFE enables data-efficient scar classification.
+
+</p><h3>The Delta</h3><p>
+Compared to Adaptive Confidence Regularization for Multimodal Failure Detection, ScaFE differs in its focus on data-efficient scar classification rather than multimodal failure detection. While ACR introduces a novel framework for detecting failures in multimodal contexts, ScaFE leverages a large language model to generate deterministic, executable feature programs for scar classification, achieving 81.0% accuracy on a leave-one-site-out evaluation. In contrast to ACR's emphasis on confidence regularization and outlier synthesis, ScaFE prioritizes data governance and reproducibility by executing feature programs in a restricted local environment and returning only aggregate validation statistics and feature-level SHAP summaries.
+
+</p><h3>Why It Matters</h3><p>
+ScaFE's approach has significant practical implications, as it enables accurate scar classification while addressing concerns around data governance and reproducibility. By generating deterministic feature programs and executing them in a restricted local environment, ScaFE ensures that sensitive patient data remains secure and audit trails are maintained. This is particularly important in healthcare applications, where data privacy and regulatory compliance are paramount.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for ScaFE:<br>1. **Clinical decision support systems**: ScaFE can be integrated into clinical decision support systems to provide accurate scar classification and support diagnosis and treatment planning.<br>2. **Telemedicine platforms**: ScaFE's ability to operate on clinical photographs makes it suitable for telemedicine platforms, where remote diagnosis and consultation are common.<br>3. **Medical research studies**: ScaFE can be used in medical research studies to analyze and classify scar images, supporting the development of new treatments and therapies.
+
+</p><h3>Impact Score</h3><p>
+High, as ScaFE's innovative approach to scar classification addresses significant challenges in healthcare, including data governance, reproducibility, and accuracy, making it a valuable tool for clinical decision support and medical research.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28538v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28527v1" target="_blank" class="card-title">MANTA: Multi-Agent Network Topology Adaptation for Self-Evolving Multi-Agent Systems</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+MANTA is a framework for Multi-Agent Network Topology Adaptation that enables communication structures to self-evolve at inference time, improving complex problem solving in multi-agent systems. It allows for dynamic adjustments to agent roles, communication links, and other factors to optimize performance. This approach differs from traditional methods that treat communication topology as a fixed design choice or an offline optimization target.
+
+</p><h3>The Delta</h3><p>
+Compared to Frontis-MA1, MANTA is a more specialized framework for multi-agent network topology adaptation, whereas Frontis-MA1 is a meta-evolution agent for machine learning engineering. While Frontis-MA1 improves its performance through recursive self-improvement, MANTA focuses on adapting the communication structure of multi-agent systems to improve problem-solving efficiency. MANTA's ability to modify agent roles, communication links, execution order, information visibility, and validation pathways at inference time is a key differentiator from Frontis-MA1's fixed task-conditioned topology.
+
+</p><h3>Why It Matters</h3><p>
+MANTA's ability to self-evolve communication structures at inference time has significant practical implications for complex problem-solving tasks. By dynamically adapting to changing conditions and task requirements, MANTA can improve the efficiency and effectiveness of multi-agent systems, leading to better outcomes in a wide range of applications.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for MANTA:<br>1. **Information seeking tasks**: MANTA can be used to optimize the communication structure of multi-agent systems tasked with gathering and processing large amounts of information.<br>2. **Tool use and planning**: MANTA's dynamic adaptation capabilities can be applied to tasks that require agents to use tools and plan complex sequences of actions.<br>3. **Workflow execution and mathematical reasoning**: MANTA can be used to improve the performance of multi-agent systems in tasks that involve executing complex workflows and solving mathematical problems.
+
+</p><h3>Impact Score</h3><p>
+High, MANTA's ability to self-evolve communication structures at inference time has the potential to significantly improve the performance of multi-agent systems in complex problem-solving tasks.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28527v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28520v1" target="_blank" class="card-title">Agents That Certify Their Own Exploits: Confidence-Scheduled Restricted Responses for Safe Opponent Exploitation</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+Confidence-Scheduled Restricted Responses (CS-RNR) is a method for safe opponent exploitation in two-player zero-sum imperfect-information games. It allows an agent to compute a certificate on its deployed strategy, ensuring that every exploit is audited and safe. This approach addresses the challenge of diffuse deviations in imperfect-information games.
+
+</p><h3>The Delta</h3><p>
+Compared to Conformal Policy Control, the new item introduces a more specific method for opponent exploitation in imperfect-information games, whereas Conformal Policy Control focuses on regulating the behavior of an agent in high-stakes environments by imitating a safe reference policy. The new item, Confidence-Scheduled Restricted Responses, provides a safety guarantee through a certificate computed by the agent itself, which is not a feature of Conformal Policy Control. Additionally, the new item addresses the challenge of diffuse deviations in imperfect-information games, whereas Conformal Policy Control aims to balance exploration and safety in high-stakes environments.
+
+</p><h3>Why It Matters</h3><p>
+CS-RNR has practical significance because it enables agents to safely exploit opponents in complex, imperfect-information games, which is crucial in applications like poker, negotiation, and other competitive domains. By providing a certificate-based safety guarantee, CS-RNR can help build trust in AI decision-making and facilitate the deployment of more sophisticated game-playing agents.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for CS-RNR:<br>1. **Poker and card games**: CS-RNR can be used to develop AI agents that can safely exploit human opponents in poker and other card games.<br>2. **Negotiation and bargaining**: The method can be applied to negotiation and bargaining scenarios, where agents need to balance cooperation and competition.<br>3. **Cybersecurity and adversarial games**: CS-RNR can be used to develop AI agents that can safely engage with and exploit adversarial agents in cybersecurity and other high-stakes domains.
+
+</p><h3>Impact Score</h3><p>
+High, because CS-RNR provides a novel and effective method for safe opponent exploitation in imperfect-information games, which can have significant implications for the development of more sophisticated and trustworthy AI agents.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28520v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28503v1" target="_blank" class="card-title">InfoOps Bench: A live information operations safety benchmark</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+InfoOps Bench is a live information operations safety benchmark that measures the integrity of frontier language models against being co-opted for state-backed information operations. It draws on over 2,100 information operations from a live monitoring pipeline and tests 17 models from 8 providers across four prompt framings. This benchmark provides a dynamic and constantly updated assessment of language models' vulnerability to information operations.
+
+</p><h3>The Delta</h3><p>
+Compared to ORCA-bench, the InfoOps Bench is a more focused benchmark, specifically designed to measure the integrity of language models against state-backed information operations, whereas ORCA-bench assesses their ability to perform oncall root cause analysis. The InfoOps Bench draws on a larger dataset of over 2,100 information operations, whereas ORCA-bench uses 1,079 RCA tasks. Additionally, the InfoOps Bench reports a wider range of integrity scores (8.8% to 94.5%) compared to ORCA-bench's RCA accuracy (10.0% to 25.3%).
+
+</p><h3>Why It Matters</h3><p>
+The InfoOps Bench has significant practical implications as it highlights the vulnerability of language models to state-backed information operations, which can have serious consequences for national security, public opinion, and social stability. By providing a benchmark for measuring the integrity of language models, InfoOps Bench can help developers and researchers identify and mitigate potential risks associated with language models being co-opted for malicious purposes.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for the InfoOps Bench:<br>1. **Language model development**: Use the InfoOps Bench to test and evaluate the integrity of language models against state-backed information operations.<br>2. **Information operations detection**: Utilize the benchmark to identify potential vulnerabilities in language models and develop strategies to detect and prevent information operations.<br>3. **National security applications**: Apply the InfoOps Bench to assess the security risks associated with language models used in national security contexts, such as intelligence gathering or propaganda detection.
+
+</p><h3>Impact Score</h3><p>
+High, as the InfoOps Bench provides a critical assessment of language models' vulnerability to state-backed information operations, which can have significant consequences for national security and social stability.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28503v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28498v1" target="_blank" class="card-title">TCA-SIR: Learning Target-Conditioned Abstractions for Scientific Inspiration Retrieval</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            <span class="badge tag-badge">AI_MODEL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+TCA-SIR is a novel approach to Scientific Inspiration Retrieval (SIR) that learns to generate target-conditioned abstractions, enabling more effective retrieval of transferable abstract principles. This method reformulates SIR as target-conditioned abstraction, where the retrieval object is a transferable abstract principle extracted from a candidate specifically for the target. By doing so, TCA-SIR improves upon existing SIR methods that rely solely on topical similarity.
+
+</p><h3>The Delta</h3><p>
+Compared to MOOSE-Chem, TCA-SIR improves HitRate@top4% by more than 10 percentage points, demonstrating a significant advancement in Scientific Inspiration Retrieval (SIR) performance. This improvement can be attributed to TCA-SIR's ability to learn target-conditioned abstractions, which explicitly represent how a candidate inspiration transfers to a target problem, allowing for more effective retrieval of transferable abstract principles.
+
+</p><h3>Why It Matters</h3><p>
+The TCA-SIR approach has significant practical implications for AI-driven scientific hypothesis generation, as it enables the retrieval of remote inspirations that may not be topically similar but contain reusable problem-solving principles. By improving the retrieval of transferable abstract principles, TCA-SIR can facilitate the discovery of novel scientific hypotheses and accelerate the scientific discovery process.
+
+</p><h3>Where To Use It</h3><p>
+Here are some concrete use cases for TCA-SIR:<br>1. **Scientific hypothesis generation**: TCA-SIR can be used to generate novel scientific hypotheses by retrieving transferable abstract principles from existing research papers.<br>2. **Innovation acceleration**: TCA-SIR can be applied to accelerate innovation in various fields by facilitating the discovery of remote inspirations that can be adapted to solve complex problems.<br>3. **Research assistance**: TCA-SIR can be used as a research assistant tool to help scientists and researchers identify relevant and transferable abstract principles from existing research papers.
+
+</p><h3>Impact Score</h3><p>
+High, because TCA-SIR's ability to learn target-conditioned abstractions and predict transferability has the potential to significantly accelerate scientific discovery and innovation by retrieving remote inspirations that may have been overlooked by traditional SIR methods.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28498v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <div>
+                        <a href="https://arxiv.org/pdf/2607.28488v1" target="_blank" class="card-title">SCOPE: Supply-Chain Operations through Coupled Policies for End-to-End Coordination</a>
+                        <div class="badges">
+                            <span class="badge" style="background: rgba(192, 57, 43, 0.2); color: #ff7b72; border: 1px solid rgba(192, 57, 43, 0.5);">
+                                🔴 high
+                            </span>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="analysis-content">
+                    <h3>What It Is</h3><p>
+SCOPE is a composite policy model designed for end-to-end coordination in supply-chain operations, representing entities as tokens and mapping them to decision interfaces. This approach aims to unify operational planning by integrating operationally coupled decisions. The model enables a more holistic view of supply-chain management, potentially improving efficiency and reducing costs.
+
+</p><h3>The Delta</h3><p>
+Compared to the learned transition models proposed in "On Sample-Efficient Generalized Planning via Learned Transition Models", SCOPE: Supply-Chain Operations through Coupled Policies for End-to-End Coordination offers a more specific application of transition modeling to supply-chain operations. While the learned transition models focus on generalizing planning across families of problems, SCOPE aims to unify operational planning in supply chains by representing entities as tokens and mapping each token type to the corresponding decision interface. This approach enables operationally coupled decisions, such as assortment, source assignment, replenishment frequency, and route feasibility, to be made in a more integrated and coordinated manner, potentially reducing stockouts, inventory exposure, and avoidable transportation.
+
+</p><h3>Why It Matters</h3><p>
+The practical significance of SCOPE lies in its ability to integrate operationally coupled decisions in supply-chain operations, which can lead to reduced stockouts, inventory exposure, and avoidable transportation costs. By providing a unified view of operational planning, SCOPE can help organizations make more informed decisions and improve their overall supply-chain efficiency.
+
+</p><h3>Where To Use It</h3><p>
+Here are some specific use cases for SCOPE:<br>1. **Retail inventory management**: SCOPE can be used to optimize inventory levels and replenishment schedules for retail stores, taking into account factors such as demand, supply, and transportation costs.<br>2. **Manufacturing supply-chain optimization**: SCOPE can be applied to manufacturing supply chains to integrate decisions related to production planning, inventory management, and logistics.<br>3. **Pharmaceutical supply-chain management**: SCOPE can be used to optimize the supply chain for pharmaceutical companies, ensuring that medications are delivered to the right locations at the right time while minimizing costs and reducing inventory exposure.
+
+</p><h3>Impact Score</h3><p>
+High, because SCOPE has the potential to significantly improve supply-chain efficiency by integrating operationally coupled decisions and providing a unified view of operational planning.</p>
+                </div>
+                
+                <div class="source-meta">
+                    <span>📡 Source: ARXIV</span>
+                    <span>🔗 <a href="https://arxiv.org/pdf/2607.28488v1" target="_blank" style="color: var(--text-secondary);">arxiv.org</a></span>
+                </div>
+            </article>
+
+        </main>
+        
+        <footer class="footer">
+            Generated autonomously by the ARIA Multi-Agent Pipeline.
+        </footer>
+    </div>
+</body>
+</html>
